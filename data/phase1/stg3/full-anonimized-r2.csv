@@ -1,0 +1,378 @@
+exercise,difficulty,confusing-ambiguous,missing-element-in-stem,distractor-valid,too-much-info,not-programming,wrong-proposed,implausible-dist,other-errors,comments,username
+andres/20250331-100412tagged/result-egmod-dif1-0.json,2,False,False,False,False,False,True,False,False,"El resultado que me da es 445.
+El difícil por la recursividad.",user2
+andres/20250331-100412tagged/result-egmod-dif1-0.json,1,False,False,False,False,False,True,False,False,"El resultado es: 445.
+
+Sobre el ejercicio:
+Requiere entender la recursividad. Si se ha entendido, se reduce a hacer el cálculo.",user4
+andres/20250331-100412tagged/result-egmod-dif1-100.json,0,False,False,False,False,False,False,False,True,"En el temario de la asignatura no se ve POO (class)
+En este caso, no evalúo la dificultad.",user2
+andres/20250331-100412tagged/result-egmod-dif1-100.json,0,True,False,True,False,False,False,False,True,"El código no necesita modificación para funcionar correctamente. Por otra parte, puesto que la especificación de tipos es una sugerencia, el código funciona bien tanto si se indica `x:int` o `x:str`. 
+El ejercicio incluye definición de clases, que no está en el temario.",user4
+andres/20250331-100412tagged/result-egmod-dif1-101.json,0,False,False,False,False,False,False,False,True,class --> no entra en el temario,user2
+andres/20250331-100412tagged/result-egmod-dif1-101.json,0,True,False,False,False,False,False,False,True,"Se habla de entrada, pero no hay entrada de usuario.
+No se puede ejecutar `obj.metodo(7)`, el número de parámetros es incorrecto.
+Atención: Incluye definición de clases. ",user4
+andres/20250331-100412tagged/result-egmod-dif1-102.json,0,False,False,False,False,False,False,False,True,Voy a ignorar todos los que son POO,user2
+andres/20250331-100412tagged/result-egmod-dif1-102.json,1,False,False,False,False,False,False,False,False,"Sobre el ejercicio:
+Requiere entender los conceptos de clase, método, y cómo al definir métodos con el mismo nombre, el último sobreescribe al anterior. Aunque no está claro que el ejercicio permita identificar algún error o confusión habitual acerca de estos conceptos.",user4
+andres/20250331-100412tagged/result-egmod-dif1-103.json,0,False,False,False,False,False,False,False,True,POO,user2
+andres/20250331-100412tagged/result-egmod-dif1-103.json,0,True,False,True,False,False,True,False,False,"En Python no hay sobrecarga de métodos como tal.
+Lo que ocurriría si se añadiese la otra definición del método, es que se sobreescribiría. Por tanto, habría que elegir la respuesta que incluye un parámetro por defecto, para que sea válida con 2 o 3 parámetros.
+La respuesta correcta sería:
+    def operar(self, a, b, c=0):
+        return a + b + c
+",user4
+andres/20250331-100412tagged/result-egmod-dif1-104.json,0,False,False,False,False,False,False,False,True,POO,user2
+andres/20250331-100412tagged/result-egmod-dif1-104.json,0,True,False,False,False,False,False,False,True,"Se alude a entrada de usuario ausente en el código. Por lo tanto, ninguna de las respuestas tiene sentido.",user4
+andres/20250331-100412tagged/result-egmod-dif1-105.json,0,False,False,False,False,False,True,False,False,"El resultado es 15,15",user2
+andres/20250331-100412tagged/result-egmod-dif1-105.json,0,False,False,False,False,False,True,False,False,"La respuesta correcta es: 15,15.
+Sobre el ejercicio:
+Es más un ejercicio de concentración para hacer correctamente las operaciones, y no tanto la verificación del conocimiento de algún concepto específico de programación.",user4
+andres/20250331-100412tagged/result-egmod-dif1-105.json,0,False,False,False,False,True,True,False,False,"respuesta correcta: 15,15",user8
+andres/20250331-100412tagged/result-egmod-dif1-106.json,0,False,False,True,False,False,False,False,False,X*2 y y+5 también son respuestas correctas,user2
+andres/20250331-100412tagged/result-egmod-dif1-106.json,0,False,False,True,False,False,True,False,False,"x*2, y+5 son respuestas válidas. x+y no lo es.",user4
+andres/20250331-100412tagged/result-egmod-dif1-107.json,0,True,False,False,False,False,False,False,False,"""si el usuario introduce inicialmente"" -> el usuario no debe introducir nada. La pregunta sería qué se muestra por pantalla al ejecutar este código.",user2
+andres/20250331-100412tagged/result-egmod-dif1-107.json,0,True,False,False,False,False,False,False,False,El usuario no tiene que introducir nada. Se aluda a una entrada de usuario ausente en el código.,user4
+andres/20250331-100412tagged/result-egmod-dif1-107.json,0,False,False,False,False,True,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-108.json,0,False,False,False,False,False,False,False,False,,user2
+andres/20250331-100412tagged/result-egmod-dif1-108.json,0,False,False,False,False,False,False,False,False,"Sobre el ejercicio:
+Requiere tener claros los conceptos de función y ámbito de las variables. ",user4
+andres/20250331-100412tagged/result-egmod-dif1-109.json,0,True,False,False,False,False,True,False,False,El resultado es 15,user2
+andres/20250331-100412tagged/result-egmod-dif1-109.json,0,True,False,False,False,False,False,False,False,Hay dos preguntas diferentes en el enunciado. Las opciones responden a la segunda (bajo el código).,user4
+andres/20250331-100412tagged/result-egmod-dif1-109.json,0,True,False,False,False,False,True,False,False,La respuesta es 15.,user1
+andres/20250331-100412tagged/result-egmod-dif1-10.json,0,False,False,False,False,False,False,False,False,,user2
+andres/20250331-100412tagged/result-egmod-dif1-10.json,0,False,False,False,False,False,False,False,False,"Muy fácil, en cuanto sabes un mínimo.",user4
+andres/20250331-100412tagged/result-egmod-dif1-10.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-110.json,0,True,False,False,False,False,False,False,False,He marcado el error porque no solemos definir una función dentro de otra. Aunque la respuesta dada es correcta.,user2
+andres/20250331-100412tagged/result-egmod-dif1-110.json,1,False,False,False,False,False,False,False,False,"Sobre el ejercicio:
+Requiere tener claros los conceptos de funciones y ámbitos.",user4
+andres/20250331-100412tagged/result-egmod-dif1-111.json,0,False,False,False,False,False,True,False,False,La ejecución da como resultado 10,user2
+andres/20250331-100412tagged/result-egmod-dif1-111.json,1,False,False,True,False,False,True,False,False,El resultado correcto es 10.,user4
+andres/20250331-100412tagged/result-egmod-dif1-111.json,1,False,False,True,False,False,True,False,False,la respuesta correcta es 10,user8
+andres/20250331-100412tagged/result-egmod-dif1-112.json,1,False,False,False,False,False,False,False,False,"Dificultad media porque se aborda la recursividad y les suele resultar complicado, aunque en este caso el ejemplo es sencillo.",user2
+andres/20250331-100412tagged/result-egmod-dif1-112.json,0,False,False,False,True,True,False,True,False,"Si se conoce el concepto de factorial, resulta muy fácil.",user4
+andres/20250331-100412tagged/result-egmod-dif1-113.json,2,False,False,False,False,False,False,False,False,Mucho cálculo y recursividad,user2
+andres/20250331-100412tagged/result-egmod-dif1-113.json,2,False,False,False,False,False,False,False,False,,user4
+andres/20250331-100412tagged/result-egmod-dif1-114.json,1,False,False,False,False,False,True,False,False,La ejecución me da como resultado 56.3999,user2
+andres/20250331-100412tagged/result-egmod-dif1-114.json,0,False,False,False,False,False,True,False,False,La respuesta correcta es: 56.39999999999999,user4
+andres/20250331-100412tagged/result-egmod-dif1-114.json,0,False,False,False,False,False,True,False,False,La respuesta es 56.3999999999999999999999,user1
+andres/20250331-100412tagged/result-egmod-dif1-115.json,0,False,False,False,False,False,False,False,False,,user2
+andres/20250331-100412tagged/result-egmod-dif1-115.json,0,False,False,True,False,False,False,False,False,"Serían opciones válidas para evitar error de tipo:
+resultado = a + b + c + int(d)
+resultado = str(a) + str(b) + c + str(d)
+
+",user4
+andres/20250331-100412tagged/result-egmod-dif1-115.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-116.json,0,False,False,False,False,False,True,False,False,"Con esa respuesta, el resultado da False
+La última es la correcta",user2
+andres/20250331-100412tagged/result-egmod-dif1-116.json,0,False,False,True,False,False,True,False,False,"Las siguientes secuencias de datos sí producirían resultado 'True':
+""Hola Mundo"" 7 5
+""Texto"" 5 2 ",user4
+andres/20250331-100412tagged/result-egmod-dif1-116.json,0,False,False,True,False,False,True,False,False,"Distractor:""Hola Mundo"" 7 5
+
+Distractor:""Texto"" 5 2
+
+Estos distractores devuelven 'True'.",user1
+andres/20250331-100412tagged/result-egmod-dif1-117.json,0,False,False,False,False,False,True,False,False,Al ejecutar me da -5,user2
+andres/20250331-100412tagged/result-egmod-dif1-117.json,1,False,False,False,False,False,True,False,False,"La respuesta correcta es: -5
+",user4
+andres/20250331-100412tagged/result-egmod-dif1-117.json,0,False,False,False,False,False,True,False,False,respuesta correcta = -5,user8
+andres/20250331-100412tagged/result-egmod-dif1-118.json,0,False,False,False,True,False,False,False,False,Es bastante obvia,user2
+andres/20250331-100412tagged/result-egmod-dif1-118.json,0,False,False,False,False,False,False,True,False,"Tal como se plantea la pregunta, no es necesario entender el código ofrecido para responderla, podría aplicarse a cualquier función.",user4
+andres/20250331-100412tagged/result-egmod-dif1-118.json,0,False,True,False,False,False,False,False,True,"El código ya tiene una línea return total.Si se quiere añadir una línea para devolver el valor absoluto, debe especificarse si se reemplaza esa línea o se añade antes.",user1
+andres/20250331-100412tagged/result-egmod-dif1-119.json,1,False,False,True,False,False,False,False,False,Las dos primeras opciones también son correctas,user2
+andres/20250331-100412tagged/result-egmod-dif1-119.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-11.json,0,False,False,True,False,False,False,False,False,3+5 también produce ese resultado,user2
+andres/20250331-100412tagged/result-egmod-dif1-11.json,0,False,False,True,False,False,False,False,False,3 y 5 son tambien respuestas validas,user8
+andres/20250331-100412tagged/result-egmod-dif1-120.json,1,False,False,False,False,False,True,False,False,El resultado que me da es 62,user2
+andres/20250331-100412tagged/result-egmod-dif1-121.json,1,False,True,False,False,False,False,False,False,"No existe tal #LINEA FALTA.
+De hecho, la línea ""max_frecuencia = cuenta"" ya está incluida en el enunciado.",user2
+andres/20250331-100412tagged/result-egmod-dif1-122.json,2,True,False,False,False,False,True,False,False,"No queda claro dónde se realiza la ""entrada"". No hay un input que lea de teclado. ¿Se supone que es el valor que debe tomar input_sequence? Si es así, no debería darle valores de inicio.
+
+Además, en caso de dar a input_sequence el valor de las opciones de respuesta, ninguna da como resultado True.",user2
+andres/20250331-100412tagged/result-egmod-dif1-123.json,2,False,False,False,False,False,False,False,False,No vemos argumentos *,user2
+andres/20250331-100412tagged/result-egmod-dif1-124.json,0,False,False,False,False,False,False,False,True,Yo misma no estoy segura de la respuesta :S,user2
+andres/20250331-100412tagged/result-egmod-dif1-124.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-125.json,2,False,False,False,False,False,False,False,True,Se produce un error de compilación,user2
+andres/20250331-100412tagged/result-egmod-dif1-126.json,0,False,False,False,False,False,False,False,False,,user2
+andres/20250331-100412tagged/result-egmod-dif1-127.json,0,True,False,False,False,False,False,False,False,Realmente no falta una línea sino que hay que modificar la última.,user2
+andres/20250331-100412tagged/result-egmod-dif1-127.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-128.json,0,False,False,True,False,False,False,False,False,5 y 5 / 10 y 0 también producen la respuesta esperada.,user2
+andres/20250331-100412tagged/result-egmod-dif1-129.json,0,False,False,False,False,False,False,False,False,,user2
+andres/20250331-100412tagged/result-egmod-dif1-12.json,0,False,False,False,False,False,True,False,False,Al ejecutar la respuesta es 50.5,user2
+andres/20250331-100412tagged/result-egmod-dif1-12.json,0,False,False,False,False,False,True,False,False,respuesta correcta 50.5,user8
+andres/20250331-100412tagged/result-egmod-dif1-130.json,0,True,False,False,False,False,False,False,False,No hay que reemplazar ninguna estructura sino indicar de qué estructura se trata ¿no es así? En la asignatura no vemos set (sí dict) y esto es un diccionario ¿no?,user2
+andres/20250331-100412tagged/result-egmod-dif1-131.json,0,True,True,False,False,False,True,False,False,"No hay entrada
+El resultado es 13",user2
+andres/20250331-100412tagged/result-egmod-dif1-132.json,1,False,False,False,False,False,False,False,False,"- No usamos (al menos yo) funciones anidadas
+",user2
+andres/20250331-100412tagged/result-egmod-dif1-133.json,0,True,False,False,False,False,False,False,False,"No vemos funciones anidadas, por lo que eliminaría este ejercicio.
+OBSERVACIÓN: los ejercicios de funciones que se muestran son, a menudo, sobre recursividad y funciones anidadas. Deberíamos poder producir ejercicios más ""estándar"" que permitan practicar con funciones.",user2
+andres/20250331-100412tagged/result-egmod-dif1-134.json,0,True,False,False,False,False,True,False,True,"Se plantea una segunda pregunta para la que no se dan opciones de respuesta (la del ámbito)
+El resultado de ejecución me da 8",user2
+andres/20250331-100412tagged/result-egmod-dif1-135.json,0,False,False,False,False,False,False,False,False,,user2
+andres/20250331-100412tagged/result-egmod-dif1-136.json,0,True,False,False,False,False,False,False,False,"No entiendo esta parte: ""asumiendo que el valor de `b` no se modifica antes de la impresión?""",user2
+andres/20250331-100412tagged/result-egmod-dif1-136.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-137.json,0,False,False,False,False,False,True,False,False,"El resultado que me da es este: (1, 10, {8, 9, 11, 7})",user2
+andres/20250331-100412tagged/result-egmod-dif1-138.json,1,False,False,False,False,False,True,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-139.json,0,False,False,False,False,False,True,False,False,Ninguna de las líneas de código daría un error de ejecución.,user5
+andres/20250331-100412tagged/result-egmod-dif1-13.json,2,True,False,True,False,False,True,False,False,"Dándonos ya a y b, sabemos que c siempre es más que 10, por tanto no haría falta añadir nada.
+Si consideramos que a y b, son datos que se han puesto de ejemplo, pero que en un código real se van a leer de otro sitio (stdin, un fichero...)
+
+La respuesta es incorrecta. Porque si c ya es mayor que 10, y sabiendo que c es la suma de a + b, ya se cumple que d sea el doble de la suma de a + b. Con esto sería cuatro veces la suma de a + b.
+EL último distractor es el que consideraría como válido, ya que parece que el enunciado no quiere que d sea el doble si la suma es menor de 10. Con esa respuesta dejaría de ser el doble.",user5
+andres/20250331-100412tagged/result-egmod-dif1-13.json,1,True,False,False,False,False,True,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-140.json,1,False,False,True,False,False,False,False,False,Las respuestas 10 y 13 también son correctas.,user5
+andres/20250331-100412tagged/result-egmod-dif1-141.json,2,False,False,False,False,False,False,False,False,"La respuesta es correcta pero me parece que es demasiado complicado desde el punto de vista docente ya que no les explicamos cómo acceder a variables globales (se consideran una mala praxis) y menos aún cómo usarlas para modificarlas. Tampoco les explicamos funciones dentro de otras funciones.
+
+Creo que es interesante para discutir el ámbito de las variables, pero deberían tener un nivel básico alto de lo que se da en Prog1.",user5
+andres/20250331-100412tagged/result-egmod-dif1-142.json,2,True,False,False,False,False,True,False,False,"Obviando el hecho comentando anteriormente sobre variables globales y funciones internas... he marcado que la respuesta es incorrecta porque... cualquiera de las respuestas es correcta, pero es que no hace falta añadir nada, ya se modifica y sin añadir nada más.",user5
+andres/20250331-100412tagged/result-egmod-dif1-143.json,0,False,False,False,False,False,True,False,False,"Obviando el tema de variables globales y funciones internas comentado anteriormente... todas las respuestas son incorrectas ya que a out_function no se le pasa ninguna entrada.
+
+Si la pregunta está mal formulada y quisiera preguntar cuál debería ser el valor de x, entonces también estaría mal, sería el 4.",user5
+andres/20250331-100412tagged/result-egmod-dif1-144.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-145.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-146.json,1,True,False,False,False,False,False,False,False,"En ningún momento se pide ningún dato al usuario, por tanto el enunciado es incorrecto.",user5
+andres/20250331-100412tagged/result-egmod-dif1-14.json,0,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-14.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-15.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-16.json,1,True,False,False,False,False,True,False,False,"Todas las opciones son incorrectas. Si se quiere cumplir con el enunciado, la solución parcial ya es errónea y es difícil (probablemente imposible) de corregirla solamente añadiendo código.",user5
+andres/20250331-100412tagged/result-egmod-dif1-17.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-18.json,2,False,False,False,False,False,True,False,False,Ninguna de las respuestas es correctas. El nivel es superior al que se imparte en Prog1 ya que no se les habla (al menos no se insiste) en los argumentos args y kwargs de las funciones.,user5
+andres/20250331-100412tagged/result-egmod-dif1-19.json,1,True,False,False,False,False,False,False,False,"no hay que añadir ninguna línea, hay que modificar la firma de la fucnión.",user5
+andres/20250331-100412tagged/result-egmod-dif1-1.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-1.json,2,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-20.json,2,False,False,False,False,False,True,False,False,"Ninguna de las respuestas es correcta. Se parece bastante a un ejercicio anterior (aunque con diferentes argumentos). No explicamos (o muy por encima) los argumentos args y kwargs, por tanto mucha gente no sabría resolver el ejercicio.",user5
+andres/20250331-100412tagged/result-egmod-dif1-21.json,2,False,False,False,False,False,False,False,False,"Es una función recursiva complicada, yo creo que les costaría sacar el resultado sin ejecutar el código.",user5
+andres/20250331-100412tagged/result-egmod-dif1-22.json,2,True,False,False,False,False,True,False,False,"No hay que añadir nada, en todo caso modificar la anteúltima línea para pasar el valor de memo:
+memo[n] = fibonacci(n-1, memo) + fibonacci(n-2, memo)",user5
+andres/20250331-100412tagged/result-egmod-dif1-23.json,2,False,False,False,False,False,False,False,False,Difícil porque no tienen suficiente experiencia con funciones recursivas y en este caso se vuelve un poco compleja.,user5
+andres/20250331-100412tagged/result-egmod-dif1-24.json,2,False,False,False,False,False,False,False,False,En Prog 1 no vemos la librería json. Pongo difícil por eso. ,user5
+andres/20250331-100412tagged/result-egmod-dif1-24.json,0,False,False,False,False,False,False,True,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-25.json,2,False,False,False,False,False,False,False,True,"La respuesta es correcta, pero no vemos ni pickle ni la escritura/lectura de ficheros binarios en Prog 1. 
+Siguiendo las indicaciones, yo diría que no es interesante desde un punto de vista docente.",user5
+andres/20250331-100412tagged/result-egmod-dif1-25.json,2,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-26.json,2,False,False,False,False,False,False,False,True,"La respuesta es correcta, pero no damos ni pickle ni lectura/escritura de ficheros binarios en Prog 1. No creo que sea una buena pregunta desde el punto de vista de aprender a programar.",user5
+andres/20250331-100412tagged/result-egmod-dif1-26.json,0,False,False,False,False,True,False,True,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-27.json,0,False,False,False,False,False,True,False,False,La respuesta correcta es 10.5,user5
+andres/20250331-100412tagged/result-egmod-dif1-27.json,0,False,False,False,False,False,True,False,False,El resultado es 10.5,user6
+andres/20250331-100412tagged/result-egmod-dif1-27.json,0,False,False,False,False,False,True,False,False,respuesta correcta 10.5,user8
+andres/20250331-100412tagged/result-egmod-dif1-28.json,1,False,False,False,False,False,False,False,True,"La respuesta es correcta, pero no hace falta llamar a float(). De las 4 posibles respuestas sería la correcta, pero bastaría con poner:
+resultado += num",user5
+andres/20250331-100412tagged/result-egmod-dif1-28.json,0,False,False,False,False,False,False,False,False,la respuesta es correcta pero también lo sería simplemente: num,user6
+andres/20250331-100412tagged/result-egmod-dif1-28.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-29.json,1,False,False,False,False,False,True,False,False,Ninguna de las respuestas es correcta,user5
+andres/20250331-100412tagged/result-egmod-dif1-29.json,1,False,False,False,False,False,True,False,False,"Tanto 123456789 como 987654321 dan como respuesta 45, que no es 15 como se pide.",user6
+andres/20250331-100412tagged/result-egmod-dif1-29.json,1,False,False,False,False,False,True,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-2.json,2,False,False,False,False,True,False,False,False,"La respuesta es correcta, pero basta con hacer la serie de fibonacci para dar el valor correcto.",user5
+andres/20250331-100412tagged/result-egmod-dif1-2.json,2,False,False,False,False,False,False,False,False,La pongo difícil porque es un rollo calcular el fibonacci de 10 ':),user6
+andres/20250331-100412tagged/result-egmod-dif1-30.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-30.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-30.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-31.json,2,False,False,True,False,False,True,False,False,"Es incorrecto, la respuesta correcta es el último distractor. De todas formas, es un nivel superior al que se da en Prog 1 ya que no se ven dict-comprehensions.",user5
+andres/20250331-100412tagged/result-egmod-dif1-31.json,2,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-32.json,1,True,False,False,False,False,False,False,False,"La respuesta es correcta porque resultado es 18 y, por tanto, contiene el 8. Pero me parece enrevesado si lo que se busca es que sirva para aprender a programar.",user5
+andres/20250331-100412tagged/result-egmod-dif1-32.json,2,False,False,False,False,False,True,False,False,La respuesta tendría que ser 18 porque 7 + 8 son 15 y 3 = 18,user6
+andres/20250331-100412tagged/result-egmod-dif1-33.json,2,False,False,True,False,False,True,False,False,"La respuesta correcta es la última. Pero es un ejercicio que sólo se puede sacar ejecutándolo, no sé si tiene interés desde el punto de vista docente.",user5
+andres/20250331-100412tagged/result-egmod-dif1-33.json,2,False,False,False,False,False,True,False,False,"La respuesta correcta es 99990000, pero además me parece demasiado difícil calcular el sumatorio de tantos números sin conocer la fórmula de Gauss o similar.",user6
+andres/20250331-100412tagged/result-egmod-dif1-33.json,1,False,False,True,False,False,True,False,False,respuesta correcta: 99990000,user8
+andres/20250331-100412tagged/result-egmod-dif1-34.json,2,True,False,False,False,False,True,False,False,"Para hacer una búsqueda binaria necesitas que la lista esté ordenada (que ya lo está). Pero por mucho que ordenes la lista (suponiendo que data no estuviera ordenada), el algoritmo seguiría siendo el de una búsqueda lineal.",user5
+andres/20250331-100412tagged/result-egmod-dif1-34.json,0,True,False,False,False,False,True,False,False,"Considerando que la lista ya está ordenada, no parece que data.sort() vaya a mejorar mucho la eficiencia.",user6
+andres/20250331-100412tagged/result-egmod-dif1-34.json,1,False,False,True,False,False,True,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-35.json,1,True,False,False,False,False,False,False,False,No se contesta a la segunda pregunta del enunciado.,user5
+andres/20250331-100412tagged/result-egmod-dif1-35.json,0,True,False,False,False,False,False,False,False,Se hacen dos preguntas en el enunciado y se responde solo a la primera.,user6
+andres/20250331-100412tagged/result-egmod-dif1-35.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-36.json,0,False,False,False,False,False,True,False,False,Ninguna de las posibles respuestas es correcta.,user5
+andres/20250331-100412tagged/result-egmod-dif1-36.json,1,False,False,False,False,False,True,False,False,Creo que el resultado es 105,user6
+andres/20250331-100412tagged/result-egmod-dif1-36.json,0,False,False,False,False,False,True,False,False,El valor de la variable 'resultado' es 105.,user1
+andres/20250331-100412tagged/result-egmod-dif1-37.json,0,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-37.json,0,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-37.json,0,False,False,False,False,True,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-38.json,1,True,False,False,False,False,True,False,False,En ningún momento se le pide al usuario que introduzca ningún dato.,user5
+andres/20250331-100412tagged/result-egmod-dif1-38.json,0,True,True,False,False,False,False,False,False,No hay entrada de datos con input o similar,user6
+andres/20250331-100412tagged/result-egmod-dif1-38.json,0,True,False,False,False,False,True,False,False,Si a=0 y b=10 la respuesta sería 27.,user1
+andres/20250331-100412tagged/result-egmod-dif1-39.json,1,False,False,False,False,False,False,False,False,Pongo medio porque no se insiste mucho en las funciones recursivas en Prog 1 e igual alguien se lía.,user5
+andres/20250331-100412tagged/result-egmod-dif1-39.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-39.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-3.json,2,False,False,False,False,False,False,False,False,No es difícil pero hay que saber OOP y ya no entra en el programa de Prog 1.,user5
+andres/20250331-100412tagged/result-egmod-dif1-3.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-40.json,2,False,False,False,False,False,False,False,False,Es difícil porque no insistimos mucho en recursividad.,user5
+andres/20250331-100412tagged/result-egmod-dif1-40.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-41.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-41.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-41.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-42.json,1,False,False,False,False,False,False,False,False,,user5
+andres/20250331-100412tagged/result-egmod-dif1-42.json,1,False,False,False,False,False,True,False,False,"10, 5 puede parecer 10.5, yo los separaría en líneas diferentes",user6
+andres/20250331-100412tagged/result-egmod-dif1-42.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-43.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-43.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-44.json,1,True,False,False,False,False,False,False,False,No entiendo bien dónde está la entrada del usuario.,user6
+andres/20250331-100412tagged/result-egmod-dif1-44.json,0,False,False,False,False,False,True,False,False,"No hay input, por lo que no hay entrada del usuario.",user7
+andres/20250331-100412tagged/result-egmod-dif1-45.json,1,False,False,False,False,False,True,False,False,"Creo que la respuesta correcta es 34, no 120:
+
+result = calculate(0) + calculate(1) + calculate(2) + calculate(3) + calculate(4
+
+result = 1 + 1 + 2 + 6 + 24
+
+result = 34",user6
+andres/20250331-100412tagged/result-egmod-dif1-45.json,1,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-45.json,0,False,False,False,False,False,True,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-46.json,0,True,False,False,False,False,False,False,False,No entiendo que haya que llamar a la función c(num) si ya la llamas justo después.,user6
+andres/20250331-100412tagged/result-egmod-dif1-46.json,0,True,False,False,False,False,False,False,False,No está claro a qué se refiere con legibilidad y mantener la línea del código.,user7
+andres/20250331-100412tagged/result-egmod-dif1-47.json,1,True,False,False,False,False,False,False,False,Creo que hacen falta unos inputs o algo para que se entienda bien dónde el usuario introduce cosas en las funciones.,user6
+andres/20250331-100412tagged/result-egmod-dif1-47.json,0,False,False,True,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-48.json,0,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-48.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-49.json,0,False,False,False,False,False,False,False,False,Yo eliminaría la palabra resultado de la línea que pone # FALTA,user6
+andres/20250331-100412tagged/result-egmod-dif1-49.json,1,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-4.json,1,True,True,False,False,False,True,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-4.json,1,False,False,False,False,False,False,False,True,la posiciónd de la línea no tiene sentido para las respuestas propuestas.,user7
+andres/20250331-100412tagged/result-egmod-dif1-50.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-50.json,0,False,False,False,False,False,True,False,False,"Con (z != 2), siempre va a dar False mientras no cambies el valor de z",user7
+andres/20250331-100412tagged/result-egmod-dif1-51.json,2,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-51.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-52.json,2,False,False,False,False,False,False,False,False,"modificar a para que valga [4, 5, 6] después de la llamada a modify induce al error.",user6
+andres/20250331-100412tagged/result-egmod-dif1-52.json,0,False,False,True,False,False,False,False,False,"[4,5,6]",user7
+andres/20250331-100412tagged/result-egmod-dif1-53.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-53.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-54.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-54.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-55.json,0,False,False,False,False,False,True,False,False,No falta nada en el código para poder llamar a la función,user6
+andres/20250331-100412tagged/result-egmod-dif1-55.json,0,True,False,False,False,False,False,False,False,La línea de respuesta ya está en el código de ejemplo.,user7
+andres/20250331-100412tagged/result-egmod-dif1-56.json,0,False,False,False,False,False,True,False,False,"Con 3, f = 3 * 2 + 2 = 8",user6
+andres/20250331-100412tagged/result-egmod-dif1-56.json,0,False,False,False,False,False,True,False,False,8,user7
+andres/20250331-100412tagged/result-egmod-dif1-56.json,0,False,False,False,False,False,True,True,True,,user1
+andres/20250331-100412tagged/result-egmod-dif1-57.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-57.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-58.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-58.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-58.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-59.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-59.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-59.json,0,True,False,False,False,False,False,False,False,"No estoy muy seguro a que se refiere, si a que es una pregunta trampa porque el archivo se cierra una vez escrito el input o a que.",user8
+andres/20250331-100412tagged/result-egmod-dif1-5.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-5.json,1,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-60.json,0,False,False,False,False,False,True,False,False,La respuesta correcta es 14,user6
+andres/20250331-100412tagged/result-egmod-dif1-60.json,0,False,False,False,False,False,True,False,False,14,user7
+andres/20250331-100412tagged/result-egmod-dif1-61.json,1,False,False,False,False,False,False,False,False,,user6
+andres/20250331-100412tagged/result-egmod-dif1-61.json,0,False,False,False,False,False,True,False,False,print(i),user7
+andres/20250331-100412tagged/result-egmod-dif1-61.json,0,False,True,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-62.json,0,False,False,False,False,False,True,False,False,"Independientemente de la entrada del usuario, imprimirá éxito por la identación",user7
+andres/20250331-100412tagged/result-egmod-dif1-62.json,0,False,True,False,False,False,False,False,False,No se entiende el enunciado,user3
+andres/20250331-100412tagged/result-egmod-dif1-63.json,1,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-63.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-63.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-64.json,0,True,False,False,False,False,False,False,False,No quéda claro dónde debe añadirse la línea,user7
+andres/20250331-100412tagged/result-egmod-dif1-64.json,0,True,False,False,False,False,True,False,False,"si compilas el código da error en la última línea, no está bien.",user3
+andres/20250331-100412tagged/result-egmod-dif1-65.json,0,False,True,False,False,False,False,False,False,No hay ningún input.,user7
+andres/20250331-100412tagged/result-egmod-dif1-65.json,0,True,False,False,False,False,True,False,False,"El enunciado produce ya la salida que se quiere, no es correcto lo que se pregunta.",user3
+andres/20250331-100412tagged/result-egmod-dif1-66.json,1,False,False,False,False,False,True,False,False,"La salida sería: nohtyP odnuM aloH
+
+Además, el tema de los \n no se muestra, por lo que el código daría errror",user7
+andres/20250331-100412tagged/result-egmod-dif1-66.json,0,True,False,False,False,False,False,False,False,"No entiendo que se quiere con este ejercicio, ni la respuestas que salen.",user3
+andres/20250331-100412tagged/result-egmod-dif1-66.json,1,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-67.json,0,False,False,False,False,False,False,False,False,"De nuevo, el tema de los espacios no está claro.",user7
+andres/20250331-100412tagged/result-egmod-dif1-67.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-68.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-68.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-69.json,1,False,False,False,False,False,True,False,False,Las respuesta es 15,user7
+andres/20250331-100412tagged/result-egmod-dif1-69.json,0,False,False,False,False,False,True,False,False,El resultado es 15,user3
+andres/20250331-100412tagged/result-egmod-dif1-6.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-6.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-70.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-70.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-70.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-71.json,0,True,False,False,False,False,False,False,False,No indica la entrada en qué variable iría.,user7
+andres/20250331-100412tagged/result-egmod-dif1-71.json,0,True,True,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-72.json,0,False,False,False,False,False,True,False,False,16,user7
+andres/20250331-100412tagged/result-egmod-dif1-72.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-72.json,1,False,False,False,False,False,True,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-73.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-73.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-74.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-74.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-74.json,1,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-75.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-75.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-76.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-76.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-77.json,0,False,False,False,False,False,True,False,False,El valor más cercano que se puede conseguir es 14,user7
+andres/20250331-100412tagged/result-egmod-dif1-77.json,0,True,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-78.json,0,False,False,False,False,False,False,False,False,,user7
+andres/20250331-100412tagged/result-egmod-dif1-78.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-79.json,0,False,False,False,False,False,True,False,False,El código ya cumple con el enunciado.,user7
+andres/20250331-100412tagged/result-egmod-dif1-79.json,0,True,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-7.json,0,False,False,False,False,False,True,False,False,"En realidad la respuesta lo cumple, pero es un comentario y no aporta nada.",user7
+andres/20250331-100412tagged/result-egmod-dif1-7.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-80.json,0,True,False,False,False,False,False,False,False,No tiene mucho sentido usar el índice del bucle como variable de entrada.,user7
+andres/20250331-100412tagged/result-egmod-dif1-80.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-80.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-81.json,0,False,False,False,False,False,False,False,False,"No es ninguna de las tres respuestas que hay que seleccionar, porque lo he comprobado",user3
+andres/20250331-100412tagged/result-egmod-dif1-81.json,0,False,False,False,False,False,True,False,False,"El resutlado es: 109.95564999999999
+
+Sobre el ejercicio:
+Sencillamente requiere entender el concepto de función. Por lo demás, se reduce a hacer el cálculo.",user4
+andres/20250331-100412tagged/result-egmod-dif1-82.json,0,True,False,False,False,False,True,False,False,No se entiende el enunciado,user3
+andres/20250331-100412tagged/result-egmod-dif1-82.json,0,False,False,False,True,False,False,True,False,"Sobre el ejercicio:
+Tal como está formulado el enunciado, la respuesta es obvia.",user4
+andres/20250331-100412tagged/result-egmod-dif1-82.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-83.json,0,False,False,False,False,False,True,False,False,"La respuesta es incorrecta, debería ser 3, y no está entre las soluciones posibles.",user3
+andres/20250331-100412tagged/result-egmod-dif1-83.json,0,False,False,False,False,False,True,False,False,La respuesta correcta es: 3,user4
+andres/20250331-100412tagged/result-egmod-dif1-83.json,0,False,False,False,False,False,True,True,False,La respuesta debe ser 3.,user1
+andres/20250331-100412tagged/result-egmod-dif1-84.json,0,True,False,False,False,False,True,False,False,"He revisado el codigo y lo que tiene que devolver es 27 y no es la respuesta, ni está dentro de las opciones.",user3
+andres/20250331-100412tagged/result-egmod-dif1-84.json,1,False,False,False,False,False,True,False,False,"La respuesta correcta es: 27
+Sobre el ejercicio:
+Sólo requiere entender el concepto de función. Una vez entendido, se reduce a realizar las operaciones.",user4
+andres/20250331-100412tagged/result-egmod-dif1-84.json,0,False,False,False,False,False,True,True,False,La respuesta correcta es 27.,user1
+andres/20250331-100412tagged/result-egmod-dif1-85.json,0,True,False,True,False,False,True,False,False,Estaría mal la respuesta correcta,user3
+andres/20250331-100412tagged/result-egmod-dif1-85.json,0,True,False,False,False,False,False,False,False,"Se han eliminado dos líneas distintas, que de deberían tener contenidos distintos.",user4
+andres/20250331-100412tagged/result-egmod-dif1-86.json,0,False,False,False,False,False,True,False,False,El resultado es 15 no 7,user3
+andres/20250331-100412tagged/result-egmod-dif1-86.json,1,True,False,False,False,False,False,False,True,"Se alude a entrada de usuario, pero no la hay. El ejercicio ya produce el resultado 15 tal y como está.",user4
+andres/20250331-100412tagged/result-egmod-dif1-86.json,0,False,False,False,False,False,True,False,False,metiendo el 4 que se da en el ejemplo ya da 15 la respuesta,user8
+andres/20250331-100412tagged/result-egmod-dif1-87.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-87.json,0,False,False,False,False,False,False,False,False,"Sobre el ejercicio:
+Simplemente requiere entender el indexado en listas y tuplas, y la sobreescritura en listas.",user4
+andres/20250331-100412tagged/result-egmod-dif1-87.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-88.json,0,True,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-88.json,0,True,False,False,False,False,True,False,False,El código ya funciona sin errores y b se mantiene inmutable.,user4
+andres/20250331-100412tagged/result-egmod-dif1-88.json,2,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-89.json,0,True,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-89.json,0,True,False,False,False,False,True,False,False,No hay que cambiar nada.,user4
+andres/20250331-100412tagged/result-egmod-dif1-89.json,0,False,False,False,False,False,True,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-8.json,0,False,False,True,False,True,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-8.json,0,False,False,False,True,True,False,False,False,,user4
+andres/20250331-100412tagged/result-egmod-dif1-8.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-90.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-90.json,0,False,False,False,False,False,False,False,False,,user4
+andres/20250331-100412tagged/result-egmod-dif1-90.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-91.json,0,True,True,False,False,False,False,False,False,Cual es la respuesta correcta ¿? no se entiende el enunciado,user3
+andres/20250331-100412tagged/result-egmod-dif1-91.json,0,False,False,False,False,False,False,True,False,"Observación:
+De todos los elementos que se podían eliminar, la línea de return es probablemente la más evidente a la hora de responder.",user4
+andres/20250331-100412tagged/result-egmod-dif1-91.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-92.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-92.json,0,True,False,False,False,False,False,False,False,Se alude a entrada de usuario ausente en el código.,user4
+andres/20250331-100412tagged/result-egmod-dif1-92.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-93.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-93.json,1,False,False,False,False,False,True,False,False,La respuesta correcta es 32.,user4
+andres/20250331-100412tagged/result-egmod-dif1-93.json,0,False,False,False,False,False,True,False,False,Imprime 32.,user1
+andres/20250331-100412tagged/result-egmod-dif1-94.json,0,True,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-94.json,0,False,False,False,False,False,False,True,False,,user4
+andres/20250331-100412tagged/result-egmod-dif1-94.json,0,False,False,False,False,False,False,False,False,,user8
+andres/20250331-100412tagged/result-egmod-dif1-95.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-95.json,0,False,False,False,False,False,True,False,False,Ninguna de las respuestas ofrecidas es correcta.,user4
+andres/20250331-100412tagged/result-egmod-dif1-95.json,0,False,False,False,False,False,True,True,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-96.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-96.json,0,False,False,False,False,False,False,False,False,,user4
+andres/20250331-100412tagged/result-egmod-dif1-96.json,0,False,False,True,False,False,True,False,False,"respueta correcta: [10] [10, 5]",user8
+andres/20250331-100412tagged/result-egmod-dif1-97.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-97.json,0,True,False,True,False,False,False,False,False,"def f(a, b=4, c=1): también sería una respuesta válida.
+Teniendo en cuenta la pregunta del enunciado, no queda claro si las opciones se refieran a añadir o modificar.",user4
+andres/20250331-100412tagged/result-egmod-dif1-97.json,0,False,False,False,False,False,False,False,False,,user1
+andres/20250331-100412tagged/result-egmod-dif1-98.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-98.json,1,False,False,False,False,False,False,False,False,,user4
+andres/20250331-100412tagged/result-egmod-dif1-99.json,0,False,False,False,False,False,True,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-99.json,0,True,False,False,False,False,True,False,False,"El enunciado pregunta por un valor, pero el código imprime dos valores: 5 y 7. Ambos son diferentes de la respuesta propuesta (4).",user4
+andres/20250331-100412tagged/result-egmod-dif1-9.json,0,False,False,False,False,False,False,False,False,,user3
+andres/20250331-100412tagged/result-egmod-dif1-9.json,0,False,False,False,False,False,False,True,False,El ejercicio es demasiado fácil.,user4
+andres/20250331-100412tagged/result-egmod-dif1-9.json,0,False,False,False,False,False,False,False,False,,user8

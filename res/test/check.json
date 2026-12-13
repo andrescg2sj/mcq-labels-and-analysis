@@ -1,0 +1,9 @@
+{ 
+    "table1": {
+        "username": "user1",
+        "indices": {
+            "different" : [1,2,5,6,7],
+            "equal": [3]
+        }
+    }
+}

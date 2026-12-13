@@ -1,0 +1,442 @@
+exercise,enough-info,correct-answer,distinct-options,obviously-wrong,code-correctness,appropriateness,clarity,difficulty,quality,comments,username
+andres/20251210-round3/chain03/result-chain03-0.json,0,1,0,0,0,0,0,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-0.json,0,1,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-100.json,0,1,0,0,0,0,0,3,2,"La respuesta correcta es ""La variable e será una lista que contiene cinco elementos.""",user3
+andres/20251210-round3/chain03/result-chain03-100.json,0,2,0,0,0,0,0,2,1,"Tanto la respuesta dada como oel distractor 2 son opciones falsas, por tanto correctas.
+La variable e contiene 6 elementos",user4
+andres/20251210-round3/chain03/result-chain03-101.json,0,3,0,0,0,0,2,2,2,"La solución correcta es progromociónGRA.
+La pregunta no es clara, dice que el resultado es una variación de la palabra programación que se puede completar como... no se entiende lo de ""se puede completar como:""",user5
+andres/20251210-round3/chain03/result-chain03-101.json,0,0,0,0,0,0,1,2,1,"La salida en pantalla es: progromociónGRA
+Aunque se puede intuir lo que pide el enunciado, no está del todo claro cuando dice ""que se puede completar como"".",user2
+andres/20251210-round3/chain03/result-chain03-102.json,1,0,0,0,0,0,0,2,2,"No se indica en qué punto del código se insertarían las opciones. El bloque de código ya hace lo que pide la pregunta sin insertar nada de código.
+La evaluación de algunas de las preguntas no tiene sentido ya que la pregunta no tiene sentido en este ejercicio. Se han respondido asumiendo que en el bloque de código en vez de ""resultado += c.upper()"" pone # INSERTAR CÓDIGO AQUÍ.",user5
+andres/20251210-round3/chain03/result-chain03-102.json,0,0,0,1,1,0,2,2,0,"El código ya incluye la opción correcta en lugar de #INSERTAR CÓDIGO AQUÍ. Además el distractor resultado += """" es obviamente incorrecto.",user3
+andres/20251210-round3/chain03/result-chain03-103.json,0,0,0,0,0,0,0,2,2,,user2
+andres/20251210-round3/chain03/result-chain03-104.json,1,3,0,0,1,0,1,1,1,El texto no está bien formateado.,user2
+andres/20251210-round3/chain03/result-chain03-105.json,0,0,0,0,0,1,0,1,3,"al menos yo no doy list comprehension, por lo que no deberia de aparecer",user6
+andres/20251210-round3/chain03/result-chain03-105.json,1,3,2,0,2,2,2,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-106.json,0,0,0,0,0,0,0,1,2,"[6] DUDA: No sé si ven en clase los métodos de str que se usan en el código: DEC. Supongo que sí porque son bastante comunes.
+",user2
+andres/20251210-round3/chain03/result-chain03-107.json,0,3,0,0,0,0,0,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-107.json,0,3,0,0,0,0,0,1,1,"Sin llegar a restarle claridad, la formulación del enunciado es un poco artificial.",user2
+andres/20251210-round3/chain03/result-chain03-108.json,0,1,0,0,0,0,0,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-108.json,0,1,0,0,0,0,0,1,1,El resultado es 10.,user2
+andres/20251210-round3/chain03/result-chain03-109.json,0,2,0,0,0,0,0,3,0,no se recomienda el ejemplo por se poco pythonico,user6
+andres/20251210-round3/chain03/result-chain03-109.json,0,2,0,0,0,0,0,3,1,"La respuesta marcada es falsa pero también el último distractor (dice que el valor de result es 25 y es 35). Por tanto, como hay que buscar las respuestas falsas, hay dos que serían correctas.",user4
+andres/20251210-round3/chain03/result-chain03-10.json,0,2,2,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-10.json,0,2,0,0,0,0,0,1,1,"Valores finales:
+a= 7
+b= 7
+c= 22
+result=36",user2
+andres/20251210-round3/chain03/result-chain03-110.json,0,3,0,0,0,0,1,2,1,"poco pythonico, funciones sin input inicial",user6
+andres/20251210-round3/chain03/result-chain03-110.json,0,3,0,0,0,0,0,1,2,"Problema similar a otros ejercicios. Uso de la variable x en dos ámbitos distintos, pero no está claro si es un defecto o ""intencional"".",user2
+andres/20251210-round3/chain03/result-chain03-111.json,1,3,0,0,0,0,2,3,0,,user6
+andres/20251210-round3/chain03/result-chain03-111.json,1,3,0,0,0,0,2,1,0,"[1]. No indica en ningún lado qué es ""lo que se espera"" del código.
+[7] El código es correcto, así que no necesita añadir nada para que sea correcto. Y encimal, todas las respuestas posibles lo hacen incorrecto.
+El hecho de duplicar el bloque de código es además una confusión añadida.
+",user2
+andres/20251210-round3/chain03/result-chain03-112.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-113.json,0,0,0,0,0,0,0,3,3,"Lo mas lógico sería que la base y la altura se introdujesen en el programa principal y no en la función imprimir_area(), aunque así es sintacticamente correcto.",user5
+andres/20251210-round3/chain03/result-chain03-113.json,0,0,0,0,0,0,0,0,1,,user1
+andres/20251210-round3/chain03/result-chain03-114.json,0,3,0,0,0,0,1,2,0,"Aunque se corrigiera, no es pythonico que main devuelva algo",user6
+andres/20251210-round3/chain03/result-chain03-114.json,1,3,0,0,0,0,0,1,2,Ninguna de las opciones da 13 como resultado porque al compilar obtienes 13 directamente.,user1
+andres/20251210-round3/chain03/result-chain03-115.json,0,3,0,0,0,0,0,1,2,La respuesta correcta es 12,user5
+andres/20251210-round3/chain03/result-chain03-115.json,0,3,0,0,0,0,1,1,1,"El valor de a al final del main es el mismo que es que retorna, es decir, 12
+Creo que la pregunta es confusa porque al final de la ejecución, justo antes del return, sí a valdría 12, pero si se entiende tras haber ejecutado el main, a no existe.",user4
+andres/20251210-round3/chain03/result-chain03-116.json,0,0,0,0,0,1,0,3,2,No vemos funciones dentro de funciones en Programación I.,user3
+andres/20251210-round3/chain03/result-chain03-116.json,1,3,0,0,0,1,2,3,1,"No hay pregunta.
+Contiene funciones anidadas (no se suelen ver en la asignatura).",user2
+andres/20251210-round3/chain03/result-chain03-117.json,0,0,0,0,0,0,0,0,2,,user6
+andres/20251210-round3/chain03/result-chain03-117.json,0,0,0,0,0,0,0,0,1,,user2
+andres/20251210-round3/chain03/result-chain03-118.json,0,2,0,0,0,0,0,3,2,"El Distractor: ""precio1 es igual a 121.0"" es también correcto. ",user3
+andres/20251210-round3/chain03/result-chain03-118.json,0,2,0,0,0,0,0,2,1,"Tanto la opción que se da como respuesta como el distractor 2 son respuestas falsas.
+- precio2 es inferior a precio3
+- precio2 no es 90 (es 108.9)",user4
+andres/20251210-round3/chain03/result-chain03-119.json,0,0,0,0,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-119.json,0,0,0,0,0,0,0,1,2,"No me gusta cómo está formulada la pregunta, pero aún así creo que se entiende claramente.",user4
+andres/20251210-round3/chain03/result-chain03-11.json,0,3,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-11.json,0,3,0,0,0,0,0,2,2,La respuesta correcta es 29.,user3
+andres/20251210-round3/chain03/result-chain03-120.json,1,3,0,0,0,0,2,1,0,,user4
+andres/20251210-round3/chain03/result-chain03-120.json,1,3,0,0,1,0,2,1,0,"No hay pregunta.
+No parece que aporte nada.",user2
+andres/20251210-round3/chain03/result-chain03-121.json,0,3,0,0,0,0,0,2,0,"Si se corrige, calidad Alta",user6
+andres/20251210-round3/chain03/result-chain03-121.json,0,3,0,0,0,0,0,2,2,"La respuesta correcta es:
+108.0
+96.0
+112.5",user3
+andres/20251210-round3/chain03/result-chain03-122.json,1,3,0,0,1,0,1,1,1,El código no aparece formateado como tal.,user2
+andres/20251210-round3/chain03/result-chain03-123.json,1,3,0,0,3,0,2,1,0,,user6
+andres/20251210-round3/chain03/result-chain03-123.json,0,0,0,0,1,0,0,0,3,"No hay código python, está todo en la Pregunta.
+El código escrito en una sola línea y sin indentación.",user5
+andres/20251210-round3/chain03/result-chain03-124.json,0,3,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-124.json,0,3,0,0,0,0,0,1,2,El resultado es: 28.,user2
+andres/20251210-round3/chain03/result-chain03-125.json,0,3,0,0,0,0,0,2,0,buena pregunta si alguna respuesta fuera correcta,user6
+andres/20251210-round3/chain03/result-chain03-125.json,0,3,0,0,0,0,0,1,3,"a+(b×c)
+el resultado es 11, 17, 17",user5
+andres/20251210-round3/chain03/result-chain03-126.json,0,1,0,0,0,0,0,1,2,"La respuesta correcta es ""Alto"".",user3
+andres/20251210-round3/chain03/result-chain03-126.json,0,1,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-127.json,0,2,0,0,0,0,0,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-127.json,0,0,0,0,0,0,0,0,2,"[5] Es tan fácil que casi diría que es obvia, aunque diría que puede despistar a quien no sepa nada.",user2
+andres/20251210-round3/chain03/result-chain03-128.json,0,0,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-128.json,0,0,0,0,0,0,0,0,2,,user4
+andres/20251210-round3/chain03/result-chain03-129.json,0,0,0,0,0,0,0,1,3,,user5
+andres/20251210-round3/chain03/result-chain03-129.json,0,0,0,1,0,0,0,1,2,"[4] DUDA: ¿Son obvias? DEC: Indico que sí son obvias, porque se puede adivinar por la semántica del ejercicio (los nombres de variables, etc).
+[5] DUDA: El código no es correcto sin la línea que falta DEC: Pero lo es al responder, así que indico que es correcto.",user2
+andres/20251210-round3/chain03/result-chain03-12.json,0,0,0,0,1,0,2,1,1,"Necesita diferencia las opciones de codigo, la condicion hace que no sea una u otra opcion, si no todo una",user6
+andres/20251210-round3/chain03/result-chain03-12.json,0,0,0,0,0,0,1,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-130.json,0,3,2,1,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-130.json,0,3,0,0,0,0,0,2,2,,user2
+andres/20251210-round3/chain03/result-chain03-131.json,0,0,0,0,0,0,0,2,3,,user6
+andres/20251210-round3/chain03/result-chain03-131.json,0,0,0,0,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-132.json,0,2,2,0,0,0,0,2,3,"Todas las respuestas son correctas, tanto la respuesta como los distractores.",user5
+andres/20251210-round3/chain03/result-chain03-132.json,0,2,0,0,0,0,0,1,1,"[3] DUDA: Toda producen 50. DEC: pero textualmente son distintas.
+",user2
+andres/20251210-round3/chain03/result-chain03-133.json,0,3,0,0,3,0,0,2,2,,user5
+andres/20251210-round3/chain03/result-chain03-133.json,0,3,0,0,0,0,0,3,3,La respuesta correcta es 70.,user3
+andres/20251210-round3/chain03/result-chain03-134.json,0,0,0,0,0,0,0,2,2,,user2
+andres/20251210-round3/chain03/result-chain03-135.json,0,0,0,0,0,0,0,1,2,,user5
+andres/20251210-round3/chain03/result-chain03-135.json,0,0,0,0,0,0,0,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-136.json,0,3,0,0,1,0,0,1,1,"Todas las opciones son verdaderas, por tanto no hay ninguna falsa
+El distractor 2 es un poco interpretable, pero sí cumple con lo que pone, la primera línea abre el fichero y la segunda escribe en el mismo, por tanto: ""escriben correctamente en el archivo"". Pero se podría considerar falsa según cómo se interprete.",user4
+andres/20251210-round3/chain03/result-chain03-136.json,0,3,0,0,1,0,0,1,1,No hay ninguna afirmación falsa entre als respuestas.,user2
+andres/20251210-round3/chain03/result-chain03-137.json,1,0,0,0,0,1,1,1,0,"[1] Al ejecutar, el código da error, porque no existe el archivo. Pero el ejercicio no nos da ninguna indicación sobre la existencia de dicho archivo.
+[7] En general, dejar un fichero abierto puede producir problemas de rendimiento, pero el código del ejercicio es tan simple que no se notaría.",user2
+andres/20251210-round3/chain03/result-chain03-138.json,0,0,0,0,0,0,0,1,2,,user3
+andres/20251210-round3/chain03/result-chain03-138.json,1,3,0,0,1,0,2,0,0,No hay pregunta.,user2
+andres/20251210-round3/chain03/result-chain03-139.json,0,0,0,0,0,0,0,0,2,,user6
+andres/20251210-round3/chain03/result-chain03-139.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-13.json,0,3,0,0,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-13.json,0,3,0,0,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-140.json,0,0,0,0,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-140.json,0,0,0,0,1,0,0,1,2,"[7] DUDA: El enunciado no aclara si existe el archivo. DEC: No hay mayor problema en asumir que existe, y el ejercicio tiene sentido.",user2
+andres/20251210-round3/chain03/result-chain03-141.json,1,3,0,0,0,0,2,1,1,"Para mí entrada en ""datos.txt"" es ambigua. PAra mí entrada lo asocio a input, por lo que la pregunta está mal redactada ",user7
+andres/20251210-round3/chain03/result-chain03-141.json,1,0,1,1,0,0,1,1,0,"La pregunta no tiene sentido, ya que habla de los datos que debería haber en el fichero datos.txt y en realidad los datos se escriben en el código antes de leerlos.",user5
+andres/20251210-round3/chain03/result-chain03-142.json,0,3,0,0,1,0,0,2,0,,user4
+andres/20251210-round3/chain03/result-chain03-142.json,1,3,0,0,1,0,0,2,1,"El código produce el error: io.UnsupportedOperation: not readable
+en la línea:
+c = a.read()",user2
+andres/20251210-round3/chain03/result-chain03-143.json,0,0,0,0,0,0,1,2,2,"""Al intentar leer el archivo"" es algo ambiguo, ya que puede tratarse tambien de leer el contenido del archivo",user6
+andres/20251210-round3/chain03/result-chain03-143.json,0,1,0,0,0,0,0,2,2,"Yo creo que lo que sucede es que se produce una excepción y se detiene la ejecución del programa, por lo que el recurso se libera.",user3
+andres/20251210-round3/chain03/result-chain03-144.json,0,0,0,0,0,0,0,3,1,Poco pythonico (funcion modifica variable fuera del scope),user6
+andres/20251210-round3/chain03/result-chain03-144.json,0,0,0,0,0,1,0,1,3,Evitamos utilizar variables globales en esta fase,user8
+andres/20251210-round3/chain03/result-chain03-145.json,0,2,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-145.json,0,0,0,0,0,0,1,3,1,"poco pythonico, puede dar lugar a dudas si es usual usar este tipo de codigo para ellos",user6
+andres/20251210-round3/chain03/result-chain03-146.json,0,0,0,0,0,0,0,3,1,funcion poco pythonico (modificacion de var segun scope),user6
+andres/20251210-round3/chain03/result-chain03-146.json,0,0,0,0,0,1,0,2,1,"[6] No es apropiada porque no debería haber funciones anidadas.
+",user2
+andres/20251210-round3/chain03/result-chain03-147.json,0,0,0,0,0,0,0,1,1,Yo respondería que ninguna ya que x= 10 ya está en el código y funciona ya,user7
+andres/20251210-round3/chain03/result-chain03-147.json,0,2,0,0,0,0,0,1,2,"Tal y como está, el código ya es correcto y se obtiene el valor deseado.
+
+La respuesta y distractores no se muestra adecuadamente formateados (como en preguntas anteriores), por lo que cuesta entender cuáles son los distractores.",user8
+andres/20251210-round3/chain03/result-chain03-148.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-148.json,0,3,0,0,0,0,0,2,2,"[9] Se usa x en dos ámbitos distintos. Lo interpreto como el desafío propio del ejercicio.
+",user2
+andres/20251210-round3/chain03/result-chain03-149.json,1,0,0,0,0,0,2,2,3,"No hay pregunta.
+Las siguientes respuestas se han realizado suponiendo que la pregunta es ¿Cual de las siguientes es correcta?",user5
+andres/20251210-round3/chain03/result-chain03-149.json,1,3,0,0,0,0,2,1,0,No hay pregunta.,user2
+andres/20251210-round3/chain03/result-chain03-14.json,0,0,0,0,1,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-14.json,0,0,0,0,0,0,0,0,2,,user3
+andres/20251210-round3/chain03/result-chain03-150.json,1,3,0,0,0,0,1,1,1,Se alude a entrada de usuario ausente en el código.,user2
+andres/20251210-round3/chain03/result-chain03-151.json,0,3,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-151.json,0,3,0,0,0,0,1,4,1,"Aunque sintácticamente es correcta, no se recomienda a los alumnos este código por ser poco pythonico. Las funciones deberían de tener los argumentos claramente puestos. Una alternativa como añadir args pero no devolver return",user6
+andres/20251210-round3/chain03/result-chain03-152.json,0,0,0,0,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-152.json,0,0,0,0,0,0,0,1,2,"Se utiliza x en dos ámbitos distintos.Algunos podrían decir que esto hace el ejercicio ""confuso"", aunque por otra parte puede ser la forma de comprobar si se entienden los ámbitos.
+[9] DUDA: si la calidad es baja o media. DEC: Lo dejo como media, porque lo entiendo como una forma válida de ver si se entienden los ámbitos.
+",user2
+andres/20251210-round3/chain03/result-chain03-153.json,0,3,2,1,0,0,0,2,3,,user1
+andres/20251210-round3/chain03/result-chain03-153.json,0,1,0,0,0,1,0,1,1,"[6] DUDA: No sé si explican funcioens lambda. DEC: Probablemente no.
+",user2
+andres/20251210-round3/chain03/result-chain03-154.json,0,0,0,0,0,0,0,3,2,,user3
+andres/20251210-round3/chain03/result-chain03-154.json,0,0,0,0,1,0,1,1,1,,user1
+andres/20251210-round3/chain03/result-chain03-155.json,0,0,0,0,0,1,0,3,3,No estoy seguro de que pasar funciones como argumentos sea parte del temario de programación 1.,user5
+andres/20251210-round3/chain03/result-chain03-155.json,1,3,0,0,0,0,1,1,1,,user1
+andres/20251210-round3/chain03/result-chain03-156.json,0,2,0,0,0,0,1,1,1,"Algo que me suena raro es que pidas importar las funcione necesarias cuando las funciones ya están definidas en el propio fichero. Habría que indicar que las funciones están en un módulo llamado ""xxx""",user7
+andres/20251210-round3/chain03/result-chain03-156.json,1,3,1,0,0,0,0,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-157.json,0,0,0,0,0,0,0,0,3,,user5
+andres/20251210-round3/chain03/result-chain03-157.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-158.json,0,0,0,0,0,0,0,1,1,,user1
+andres/20251210-round3/chain03/result-chain03-158.json,0,0,0,0,0,0,1,4,2,Yo sí les explico cómo importar módulos pero es algo que no trabajamos demasiado en Programación I. Creo que en Donosti lo trabajan más que en Bilbao. En el examen final desde luego no se pide.,user4
+andres/20251210-round3/chain03/result-chain03-159.json,1,0,0,0,0,0,1,1,3,"la pregunta no tiene sentido ya que en el código de la pregunta ya está la propia solución, es decir la entrada a la función calcular.
+La respuesta al resto de items es teniendo en cuenta que en el código de la pregunta no apareciese la respuesta",user5
+andres/20251210-round3/chain03/result-chain03-159.json,1,3,2,0,0,0,2,0,0,,user4
+andres/20251210-round3/chain03/result-chain03-15.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-160.json,0,3,0,0,0,0,0,2,0,no se recomienda que main devuelva un numero (pythonico),user6
+andres/20251210-round3/chain03/result-chain03-160.json,0,3,0,0,0,0,0,1,1,"El valor correcto es 85, por tanto no hay respuestas correctas",user4
+andres/20251210-round3/chain03/result-chain03-161.json,0,0,0,0,0,0,0,0,3,,user5
+andres/20251210-round3/chain03/result-chain03-161.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-162.json,0,0,0,0,0,0,0,1,3,,user3
+andres/20251210-round3/chain03/result-chain03-162.json,0,0,0,1,0,0,0,0,2,"[4]. DUDA: Si las opciones son tan fáciles que resultan obvias o no. DEC: Decido Obvias, porque en casos anteriores similares he respondido lo mismo.",user2
+andres/20251210-round3/chain03/result-chain03-163.json,0,0,0,0,0,0,0,2,3,,user5
+andres/20251210-round3/chain03/result-chain03-163.json,0,0,0,1,0,0,0,0,1,"Se puede adivinar fácilmente que los dos primeros distractores son afirmaciones verdaderes, y por tanto no son la respuesta.",user2
+andres/20251210-round3/chain03/result-chain03-164.json,0,0,0,0,0,0,0,1,2,,user3
+andres/20251210-round3/chain03/result-chain03-164.json,0,0,0,0,0,0,0,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-165.json,0,3,0,0,0,0,1,1,1,Lo que me confunde es que el código es correcto por lo que no necesita añadirse nada y esto no aparece en las respuestas,user7
+andres/20251210-round3/chain03/result-chain03-165.json,1,2,2,0,0,0,1,2,0,"El bloque de código es correcto tal como está.
+En realidad cualquiera de las respuestas podría incluirse en el bloque de código y el resultado sería correcto, pero ninguna hace que sea correcto ya que ya lo es.
+Si se quiere añadir algo en el lugar indicado podría ser otra llamada a la misma función con otros parámetros para ver que una función es reutilizable.",user5
+andres/20251210-round3/chain03/result-chain03-166.json,0,0,0,0,0,0,0,0,1,,user1
+andres/20251210-round3/chain03/result-chain03-166.json,0,0,0,0,0,0,1,1,1,[6] Falta claridad porque el código imprime dos números.,user2
+andres/20251210-round3/chain03/result-chain03-167.json,0,2,0,0,0,0,0,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-167.json,0,0,0,0,1,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-168.json,0,3,0,0,0,0,0,0,0,"La opcion penultima es la correcta, pero el formateo hace que sea incorrecto",user6
+andres/20251210-round3/chain03/result-chain03-168.json,0,0,0,0,0,0,1,2,2,Incluir los \n en las respuestas puede confundir.,user3
+andres/20251210-round3/chain03/result-chain03-169.json,0,3,0,0,0,0,0,3,2,,user7
+andres/20251210-round3/chain03/result-chain03-169.json,0,3,0,0,0,0,0,1,3,Resultado correcto d = 17,user5
+andres/20251210-round3/chain03/result-chain03-16.json,0,0,0,0,0,0,0,1,2,,user5
+andres/20251210-round3/chain03/result-chain03-16.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-17.json,0,3,0,0,1,0,0,1,0,"Código incorrecto sintácticamente.
+Corrigiendo el código, la respuesta ofrecida tampoco es la buena.
+En esta pregunta, no se ha generado código formateado que se pueda copiar y pegar.",user4
+andres/20251210-round3/chain03/result-chain03-17.json,1,3,0,0,1,0,1,1,1,"[7] DUDA: ¿""no clara"" o ""muy ambigua""? DEC: Pongo no clara, porque no llega a ser contradictoria o absurda.",user2
+andres/20251210-round3/chain03/result-chain03-18.json,0,0,0,0,0,0,0,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-18.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-19.json,0,2,0,0,3,0,0,3,3,"No es suficientemente clara la siguiente afirmación:
+""El bucle while incrementa x hasta 3 en cada iteración del for."" Yo diria que es falso porque solo en la primera iteración del for se ejecuta el While, pero no estoy seguro de entenderla bien.",user5
+andres/20251210-round3/chain03/result-chain03-19.json,0,1,0,0,0,0,0,1,3,,user1
+andres/20251210-round3/chain03/result-chain03-1.json,0,1,0,0,0,0,0,3,3,,user7
+andres/20251210-round3/chain03/result-chain03-1.json,0,2,0,0,0,0,0,2,1,"[2] DUDA: Dudo entre decir ""hay una correcta pero no está marcada"" y ""hay múltiples. DEC: Decido ""múltiples"", porque la otra sólo se aplicaría si hay ""una"".
+",user2
+andres/20251210-round3/chain03/result-chain03-20.json,0,0,0,1,0,0,0,1,2,,user6
+andres/20251210-round3/chain03/result-chain03-20.json,0,0,0,0,0,0,0,3,4,,user5
+andres/20251210-round3/chain03/result-chain03-21.json,1,3,0,0,0,0,0,3,3,No hace falta insertar ningún código para que haga lo que dice la pregunta. Entiendo que en la pregunta original debería faltar la comprobación de que si n es igual a 5 pare. La respuesta a las preguntas la he hecho suponiendo que es esto lo que hay que hacer en la pregunta.,user5
+andres/20251210-round3/chain03/result-chain03-21.json,0,2,0,0,0,0,2,1,0,"El código va a calcular el factorial de 10 hasta 5 (sin incluir) se añada cualquiera de las opciones que propone el enunciado.
+De todas formas, considero que la calidad es muy baja porque un while con un break me parece una forma chapucera de calcular un factorial. Se podría simplemente poner while n > 5: y evita un break que por lo general no son buena idea cuando se usa el while.",user4
+andres/20251210-round3/chain03/result-chain03-22.json,0,3,0,0,0,0,0,3,3,La respuesta correcta es 20.,user3
+andres/20251210-round3/chain03/result-chain03-22.json,0,3,0,0,0,0,0,3,3,,user1
+andres/20251210-round3/chain03/result-chain03-23.json,0,0,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-23.json,1,3,0,0,0,0,2,1,1,"El enunciado pregunta por un error, pero el código no tiene errores, así que no hay forma de dar sentido al ejercicio.",user2
+andres/20251210-round3/chain03/result-chain03-24.json,1,3,0,0,1,0,2,3,0,"dos input, solo pregunta sobre uno",user6
+andres/20251210-round3/chain03/result-chain03-24.json,0,3,0,0,0,0,0,3,0,"Me parece de muy mala calidad ya que no solo no hay una respuesta correcta entre las opciones, es que me parece que es imposible encontrar una combinación que dé -3.
+Y aunque hubiera una opción válida, el problema parece más de lógica que de programación.",user4
+andres/20251210-round3/chain03/result-chain03-25.json,0,3,0,0,0,0,0,3,3,La respuesta correcta es 16,user5
+andres/20251210-round3/chain03/result-chain03-25.json,0,3,0,0,0,0,0,2,1,El valor d x al final es 16.,user2
+andres/20251210-round3/chain03/result-chain03-26.json,0,3,0,0,0,0,0,2,3,La respuesta correcta es 8,user3
+andres/20251210-round3/chain03/result-chain03-26.json,0,0,0,0,0,0,0,1,2,,user8
+andres/20251210-round3/chain03/result-chain03-27.json,0,0,0,0,0,0,0,2,3,,user5
+andres/20251210-round3/chain03/result-chain03-27.json,0,0,0,0,0,0,0,1,3,,user8
+andres/20251210-round3/chain03/result-chain03-28.json,0,2,0,0,0,0,1,1,0,"Si tenemos que enter en cuenta las variables hardcodeadas del programa, no tiene sentido que se diga ""puede ser"", o es o no. Si se engloba en una funcion con cualquier posible valor de x e y entonces si",user6
+andres/20251210-round3/chain03/result-chain03-28.json,0,0,0,0,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-29.json,0,0,0,0,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-29.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-2.json,0,3,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-2.json,0,3,0,0,0,0,0,1,3,"La respuesta no es la opción correcta, el resultado será """"x es mayor que y y la suma es 5""",user8
+andres/20251210-round3/chain03/result-chain03-30.json,1,3,0,0,0,0,1,1,0,"El primer distractor no aparece formateado correctamente.
+[7] Se habla de ""la saldia esperada"", pero no se explica qué es lo que se espera. En la línea 4 ya hay una línea de código, y el código ya funciona correctamente.",user2
+andres/20251210-round3/chain03/result-chain03-31.json,0,3,0,0,0,0,0,1,0,,user4
+andres/20251210-round3/chain03/result-chain03-31.json,0,3,0,0,0,0,0,1,1,"[9] Pongo calidad baja porque realmente no evalua un concepto de programación, sólo de aritmética.
+",user2
+andres/20251210-round3/chain03/result-chain03-32.json,0,0,0,0,0,0,0,1,2,,user6
+andres/20251210-round3/chain03/result-chain03-32.json,0,0,0,0,0,0,0,0,2,,user2
+andres/20251210-round3/chain03/result-chain03-33.json,0,0,0,1,0,0,0,0,2,,user1
+andres/20251210-round3/chain03/result-chain03-33.json,0,0,0,0,0,0,0,0,2,"El ejercicio permite distinguir si el alumnado entiende la diferencia entre suma de enteros y concatenación de cadenas (que usan el mismo operador). Es muy fácil, pero creo que válido.",user2
+andres/20251210-round3/chain03/result-chain03-34.json,0,3,0,0,0,0,0,2,1,Calidad alta si tuviera respuesta correcta,user6
+andres/20251210-round3/chain03/result-chain03-34.json,0,3,0,0,0,0,0,1,2,- Me da 22 como resultado para z,user8
+andres/20251210-round3/chain03/result-chain03-35.json,0,0,0,0,1,0,0,0,2,"[4] DUDA: Es tan fácil que resulta casi obvia. DEC: No ponque se puedan descartar los distractores por obvios, porque la facilidad se deber más a la pregunta en sí misma.",user2
+andres/20251210-round3/chain03/result-chain03-36.json,0,0,0,0,0,0,0,1,2,,user7
+andres/20251210-round3/chain03/result-chain03-36.json,0,0,0,0,0,0,0,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-37.json,0,0,0,1,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-37.json,0,1,0,0,0,0,0,1,1,"La respuesta correcta (afirmación falsa) es el segundo distractor.
+",user2
+andres/20251210-round3/chain03/result-chain03-38.json,0,0,0,0,0,0,0,2,3,,user5
+andres/20251210-round3/chain03/result-chain03-38.json,0,0,0,0,0,0,0,2,2,,user8
+andres/20251210-round3/chain03/result-chain03-39.json,0,0,0,1,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-39.json,0,2,0,0,0,0,1,1,1,"El código ya funciona correctamente, y no hay ninguna opción que consista en ""no añadir nada"".
+",user2
+andres/20251210-round3/chain03/result-chain03-3.json,0,3,2,0,0,0,0,0,0,No sabía qué elegir porque el código ya tiene un código para manejar el caso cuando x e y son iguales,user7
+andres/20251210-round3/chain03/result-chain03-3.json,1,3,0,1,0,0,2,0,0,"Mi primera pregunta. Salen los distractor como parte de la pregunta? No sé si es lo correcto, pero en tus ejemplos del vídeo no sale así",user6
+andres/20251210-round3/chain03/result-chain03-40.json,0,0,1,0,0,0,0,3,3,,user7
+andres/20251210-round3/chain03/result-chain03-40.json,0,0,0,0,0,0,0,1,2,,user4
+andres/20251210-round3/chain03/result-chain03-41.json,0,0,0,0,0,0,0,0,2,,user6
+andres/20251210-round3/chain03/result-chain03-41.json,1,3,0,0,1,0,2,1,0,,user4
+andres/20251210-round3/chain03/result-chain03-42.json,0,0,0,0,0,0,1,2,2,Creo que más que hablar de la entrada del usuario hablaría del valor de la variable valores.,user3
+andres/20251210-round3/chain03/result-chain03-42.json,1,3,0,0,0,0,1,2,1,"[1] Mención de entrada de usuario ausente en el código.
+[7] DUDA: ¿""algunos aspectos"" o ""muy ambigua""? DEC: ""algunos aspectos"" (proque sería fácil de arreglar).
+
+",user2
+andres/20251210-round3/chain03/result-chain03-43.json,0,3,0,0,0,0,0,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-43.json,0,3,0,0,0,0,0,2,1,"El valor de total será 34.
+Si la respuesta correcta estuviese presente, podría ser calidad alta (suficiente combineación de distintos elementos como para ser un reto).",user2
+andres/20251210-round3/chain03/result-chain03-44.json,1,3,0,0,0,0,2,1,2,"No hay enunciado de pregunta.
+Entiendo que la pregunta sería ¿Que se imprime en pantalla con este código?. El resto de respuestas están contestadas suponiendo esta pregunta.
+la respuesta correcta es 11 23 26",user5
+andres/20251210-round3/chain03/result-chain03-44.json,1,3,0,0,0,0,0,2,3,"- No hay una pregunta explícita: ""¿Cuál será el resultado de ejecutar este programa?"". Aunque se puede entender por el contexto.
+- La respuesta que me da es: 11 23 26",user8
+andres/20251210-round3/chain03/result-chain03-45.json,0,3,0,0,0,0,0,3,3,,user7
+andres/20251210-round3/chain03/result-chain03-45.json,0,0,0,0,0,0,0,2,3,La dificultad depende del momento del curso en el que estemos.,user8
+andres/20251210-round3/chain03/result-chain03-46.json,0,0,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-46.json,0,0,0,0,0,0,0,0,2,,user4
+andres/20251210-round3/chain03/result-chain03-47.json,0,0,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-47.json,0,0,0,0,1,0,0,1,2,"EL error sintactico está aquí:
+print(""El área del triángulo es:"", area)
+Debería ser:
+print(""El área del triángulo es:"" + str(area))",user1
+andres/20251210-round3/chain03/result-chain03-48.json,1,3,0,1,0,0,2,1,1,"No se podría solucionar sin modificar la primera línea resultado = multiplicar(suma(2, 3), suma(4, 5)). No sé muy bien qué pedía la pregunta",user7
+andres/20251210-round3/chain03/result-chain03-48.json,1,3,0,0,1,0,2,1,0,"No hay pregunta (sólo un comentario que no está muy claro).
+Dos distractores aparecen mal formateados.",user2
+andres/20251210-round3/chain03/result-chain03-49.json,0,3,0,0,0,0,0,2,2,La respuesta correcta es 22.,user3
+andres/20251210-round3/chain03/result-chain03-49.json,0,3,0,0,0,0,0,1,1,El valor será 22.,user2
+andres/20251210-round3/chain03/result-chain03-4.json,0,1,0,0,0,0,0,3,3,,user7
+andres/20251210-round3/chain03/result-chain03-4.json,0,1,0,0,0,0,0,1,1,,user4
+andres/20251210-round3/chain03/result-chain03-50.json,0,0,0,0,0,0,0,1,2,,user3
+andres/20251210-round3/chain03/result-chain03-50.json,0,0,0,0,1,0,0,1,2,"[4] DUDA: Los distractores son casi obvios. DEC: pero al menos exigen saber lo que es un valor de retorno, e inicializar una variable, así que decido que no son obvios.
+",user2
+andres/20251210-round3/chain03/result-chain03-51.json,1,0,0,0,0,0,2,1,3,"la pregunta ya incluye la respuesta, así que la pregunta no tiene sentido.
+El resto de preguntas se han respondido suponiendo que no se incluye la respuesta en el código de la pregunta.",user5
+andres/20251210-round3/chain03/result-chain03-51.json,1,3,0,0,0,0,1,2,1,Se alude a entrada de usuario ausente en el código.,user2
+andres/20251210-round3/chain03/result-chain03-52.json,0,3,0,0,0,0,0,0,2,,user6
+andres/20251210-round3/chain03/result-chain03-52.json,0,3,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-53.json,0,0,0,0,0,0,0,2,3,,user1
+andres/20251210-round3/chain03/result-chain03-53.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-54.json,0,0,0,1,0,0,0,0,1,,user4
+andres/20251210-round3/chain03/result-chain03-54.json,0,2,1,0,0,0,0,1,1,El tercer distractor es también válido.,user2
+andres/20251210-round3/chain03/result-chain03-55.json,0,3,0,0,0,1,0,1,1,Yo no explico esta forma de formatear la información. Uso print(f ''),user7
+andres/20251210-round3/chain03/result-chain03-55.json,0,3,0,1,0,0,0,1,1,"[4] DUDA: ¿Se puede considerar que primer distractor es obviamente erróeno?. DEC: aunque en el código no vemos str.format, sino """".format(), basta saber muy poco para ver que la afirmación es cierta, y por tanto no es respuesta correcta (falsa).
+[6] DUDA: ¿ven en clase {:.2f}?"" DEC: Aunque no se insista mucho, es probable que lo vean.
+",user2
+andres/20251210-round3/chain03/result-chain03-56.json,0,0,0,0,0,2,0,1,1,Yo este tipo de formateo no lo explico en python. Usamos directamente print-f,user7
+andres/20251210-round3/chain03/result-chain03-56.json,0,0,0,0,0,0,1,1,1,"[1] DUDA: No se entiende del todo el segundo distractor. DEC: como habla de que no habría transformación, al menos se puede descartar.
+[6] DUDA: No sé si ven este tipo de formateo en clase. DEC: Respondo Sí, porque es muy conocido, y también se usa en otros lenguajes.
+No está del todo claro lo que está preguntando, ni el conocimiento que verifica.",user2
+andres/20251210-round3/chain03/result-chain03-57.json,1,3,0,0,1,0,2,1,0,No hay enunciado,user2
+andres/20251210-round3/chain03/result-chain03-58.json,0,0,0,0,0,1,0,3,1,No hemos insistido mucho en el formateo de variables.,user3
+andres/20251210-round3/chain03/result-chain03-58.json,0,0,0,0,0,0,0,1,2,"[7]. DUDA: No sé cuántos detalles se explican sobre el formateo, DEC: pero me parece algo razonable para preguntar.",user2
+andres/20251210-round3/chain03/result-chain03-59.json,0,1,0,0,0,0,1,1,1,,user2
+andres/20251210-round3/chain03/result-chain03-5.json,0,0,0,0,0,0,0,1,2,,user5
+andres/20251210-round3/chain03/result-chain03-5.json,0,0,0,0,0,0,0,0,2,,user8
+andres/20251210-round3/chain03/result-chain03-60.json,0,0,0,0,1,0,1,3,1,yo no suelo trabajar este concepto en clase,user6
+andres/20251210-round3/chain03/result-chain03-60.json,0,0,0,0,0,1,0,1,2,No hemos visto esos modificadores de formato en la asignatura,user8
+andres/20251210-round3/chain03/result-chain03-61.json,0,1,0,0,0,0,0,2,2,La respuesta correcta es 28.,user3
+andres/20251210-round3/chain03/result-chain03-61.json,0,1,0,0,0,0,0,2,2,,user2
+andres/20251210-round3/chain03/result-chain03-62.json,0,0,1,1,0,0,0,0,0,,user1
+andres/20251210-round3/chain03/result-chain03-62.json,0,0,0,0,0,0,0,1,2,[6] DUDA: Con qué detalle se explica el formateo. DEC: Asumo que se ha explicado.,user2
+andres/20251210-round3/chain03/result-chain03-63.json,0,0,0,0,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-63.json,0,2,0,0,0,0,0,2,2,error en valor negativo es correcta tambien,user6
+andres/20251210-round3/chain03/result-chain03-64.json,1,2,1,0,0,0,1,3,3,"Hay un error y es que el factorial de 0 es 1, así que son incorrectas tanto la respuesta como el último distractor. Para que sea correcta debería indicar que result almacena el valor de la suma de los factoriales de 1 a 3, ya que cuando llega a 0 en la función recursiva devuelve 0 y no 1.",user5
+andres/20251210-round3/chain03/result-chain03-64.json,0,2,0,0,0,0,1,2,1,"[2] El problema es el caso límite, porque sum_factorial(0) devería devolver el factorial de 0, que es 1 y no 0. Por tanto, la respuesta propuesta es falsa (haciéndola correcta), pero el tercer distractor también es una afirmación falsa, haciéndola también correcta.
+[7] No está claro por qué trata de esa forma el caso 0.",user2
+andres/20251210-round3/chain03/result-chain03-65.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-65.json,0,0,0,0,0,0,0,0,2,,user2
+andres/20251210-round3/chain03/result-chain03-66.json,1,3,0,0,3,0,2,3,0,,user6
+andres/20251210-round3/chain03/result-chain03-66.json,1,0,0,0,0,1,2,3,0,"- Evitar que todo el código esté en una línea, es mucho más difícil de entender.
+- No entiendo lo que se pide.",user8
+andres/20251210-round3/chain03/result-chain03-67.json,0,0,0,0,0,0,0,4,3,"Es apropiada pero, como he comentado en alguna respuesta anterior, la recursividad se ve, pero no se trtabaja. ",user4
+andres/20251210-round3/chain03/result-chain03-67.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-68.json,0,0,0,0,1,0,0,3,2,Faltan los saltos de línea en el código mostrado.,user3
+andres/20251210-round3/chain03/result-chain03-68.json,1,2,0,0,0,1,2,3,2,"- No informa de cuál es la pregunta.
+- El código en una línea es confuso
+- El error es que no hay llamada recursiva factorial (n-1). Lo he interpretado en la respuesta ""Error de sintaxis por una llamada incorrecta a la función."" --> ""Hay múltiples respuestas correctas.""
+- Además de que tampoco existe una opción para n<0
+- No se ve recursividad o se trata muy brevemente. aunque es una función recursiva muy básica.
+",user8
+andres/20251210-round3/chain03/result-chain03-69.json,0,1,0,1,0,0,0,4,3,,user1
+andres/20251210-round3/chain03/result-chain03-69.json,0,0,0,0,0,0,1,4,2,"Teóricamente damos funciones recursivas, pero prácticamente se comentan y se enseñan algún ejemplo, pero no se trabajan realmente.",user4
+andres/20251210-round3/chain03/result-chain03-6.json,0,0,0,0,0,0,0,0,2,,user6
+andres/20251210-round3/chain03/result-chain03-6.json,0,0,0,0,0,0,0,1,2,,user2
+andres/20251210-round3/chain03/result-chain03-70.json,0,3,0,0,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-70.json,0,3,0,0,0,0,0,2,3,La respuesta correcta es 144,user5
+andres/20251210-round3/chain03/result-chain03-71.json,0,0,0,0,1,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-71.json,0,0,0,0,1,0,0,2,2,"El código está mal formateado y no funcionaría, pero se entiende.",user3
+andres/20251210-round3/chain03/result-chain03-72.json,0,3,0,0,0,0,0,2,1,,user4
+andres/20251210-round3/chain03/result-chain03-72.json,0,3,0,0,0,0,1,2,1,"[6] DUDA: No se si ven la conversión de listas a tuplas. DEC: Me parece razonable verlo en algún momento, no es muy avanzado.
+[7] La formulación del enunciado podría ser mejor.
+",user2
+andres/20251210-round3/chain03/result-chain03-73.json,0,1,0,0,0,0,0,2,3,,user7
+andres/20251210-round3/chain03/result-chain03-73.json,0,0,0,0,0,0,0,3,3,,user3
+andres/20251210-round3/chain03/result-chain03-74.json,0,3,0,0,0,2,0,4,0,,user6
+andres/20251210-round3/chain03/result-chain03-74.json,0,3,2,1,0,2,0,4,0,"La respuesta correcta es:
+f = [8, 28]",user5
+andres/20251210-round3/chain03/result-chain03-75.json,0,0,0,0,0,0,0,3,3,,user7
+andres/20251210-round3/chain03/result-chain03-75.json,1,2,0,0,0,0,1,2,2,"No se explica el propósito del código. Por lo tanto, la última opción también puede ser correcta. ¿Por qué queremos que vegetales tenga una lista? No se explica en ningún lado.",user8
+andres/20251210-round3/chain03/result-chain03-76.json,0,3,0,0,1,0,0,1,1,"En la 5, no estaba muy segura de qué contestar. El programa no compila al intentar modificar una tupla, cuando no es posible",user7
+andres/20251210-round3/chain03/result-chain03-76.json,0,3,2,0,1,0,1,2,2,A compilar el código generado da error,user1
+andres/20251210-round3/chain03/result-chain03-77.json,0,0,0,0,0,0,0,2,3,,user3
+andres/20251210-round3/chain03/result-chain03-77.json,0,0,0,0,0,0,0,3,3,,user1
+andres/20251210-round3/chain03/result-chain03-78.json,0,0,0,0,0,0,0,1,2,,user5
+andres/20251210-round3/chain03/result-chain03-78.json,0,0,0,0,0,0,0,1,1,"Lo de poner o no comillas en las respuestas puede dar lugar a equívocos, pero tampoco demuestra un mayor o menor entendimiento de los diccionarios.",user4
+andres/20251210-round3/chain03/result-chain03-79.json,0,3,0,0,0,0,0,3,3,,user7
+andres/20251210-round3/chain03/result-chain03-79.json,0,3,0,0,0,0,0,2,3,La respuesta sería 24.,user2
+andres/20251210-round3/chain03/result-chain03-7.json,0,3,0,0,0,0,0,3,1,calidad alta si tuviera respuesta correcta,user6
+andres/20251210-round3/chain03/result-chain03-7.json,0,3,0,0,0,0,0,1,2,"[8] DUDA: Entra fácil o muy fácil. DEC: Al ser un código largo, entiendo la concentración que requiere como dificultad añadida.",user2
+andres/20251210-round3/chain03/result-chain03-80.json,0,0,0,0,0,0,0,2,3,,user5
+andres/20251210-round3/chain03/result-chain03-80.json,0,0,0,0,0,0,0,2,3,,user4
+andres/20251210-round3/chain03/result-chain03-81.json,0,1,0,0,0,0,0,2,2,La respuesta correcta es: y es igual a 22,user3
+andres/20251210-round3/chain03/result-chain03-81.json,1,3,0,0,0,0,2,0,0,,user1
+andres/20251210-round3/chain03/result-chain03-82.json,1,3,0,0,3,0,2,1,1,,user6
+andres/20251210-round3/chain03/result-chain03-82.json,0,1,0,0,0,0,0,1,2,"Mejor mostrar una instrucción por cada línea.
+z es igual a 20 -> es cierta
+y = 5 -> es falsa",user8
+andres/20251210-round3/chain03/result-chain03-83.json,0,0,0,0,0,0,0,0,2,,user2
+andres/20251210-round3/chain03/result-chain03-84.json,1,3,0,0,0,0,2,0,0,,user7
+andres/20251210-round3/chain03/result-chain03-84.json,1,3,0,0,0,0,2,1,0,,user6
+andres/20251210-round3/chain03/result-chain03-85.json,0,0,0,0,0,0,0,1,2,,user6
+andres/20251210-round3/chain03/result-chain03-85.json,0,0,0,0,0,0,0,0,0,"[9] Escribo muy baja porque apenas exige capacidad aritmética (y entender cómo se ""sobreescriben"" las variables).",user2
+andres/20251210-round3/chain03/result-chain03-86.json,0,1,0,1,0,0,0,2,2,,user7
+andres/20251210-round3/chain03/result-chain03-86.json,0,1,0,0,0,0,0,0,2,"La respuesta correcta es:
+No hay error en el código, se ejecuta correctamente.",user5
+andres/20251210-round3/chain03/result-chain03-87.json,1,3,0,0,0,0,2,1,1,,user1
+andres/20251210-round3/chain03/result-chain03-87.json,1,3,0,0,0,0,1,1,0,"[7] DUDA: Entre ""poco clara o ""muy ambigua"". DEC: en anteriores revisiones he puesto ""poco clara"" en casos similares.",user2
+andres/20251210-round3/chain03/result-chain03-88.json,0,3,0,1,0,0,0,0,0,,user6
+andres/20251210-round3/chain03/result-chain03-88.json,0,3,2,0,0,2,0,0,0,,user1
+andres/20251210-round3/chain03/result-chain03-89.json,0,3,0,0,0,0,0,0,1,,user1
+andres/20251210-round3/chain03/result-chain03-89.json,0,3,0,0,0,0,0,0,0,,user4
+andres/20251210-round3/chain03/result-chain03-8.json,0,0,0,0,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-8.json,0,0,0,1,0,0,0,0,1,"[4] Los mensajes impresos por pantalla revelan la lógica del programa, haciendo que no haga falta interpretarlo.",user2
+andres/20251210-round3/chain03/result-chain03-90.json,0,3,0,0,2,1,1,3,1,,user1
+andres/20251210-round3/chain03/result-chain03-90.json,0,0,0,0,0,1,1,3,3,No damos list-comprehension en Programación I.,user4
+andres/20251210-round3/chain03/result-chain03-91.json,0,3,0,0,0,0,0,2,3,"La respuesta está mal, el archivo ""datos.txt"" sí se sobrescribirá cada vez que se ejecute el código.",user3
+andres/20251210-round3/chain03/result-chain03-91.json,0,3,0,0,0,0,0,2,2,- Todas las respuestas son correctas,user8
+andres/20251210-round3/chain03/result-chain03-92.json,0,2,2,0,0,0,0,1,1,La respuesta propuesta y el distractor 2 son iguales,user4
+andres/20251210-round3/chain03/result-chain03-92.json,0,2,1,0,0,0,0,2,3,"Pongo calidad alta porque es específica de archivos, y permite evaluar aspectos concretos.",user2
+andres/20251210-round3/chain03/result-chain03-93.json,0,3,0,0,1,0,1,2,2,"No hay un ""__________"" en el código, está ya la respuesta correcta.",user3
+andres/20251210-round3/chain03/result-chain03-93.json,1,0,0,1,1,0,1,1,2,,user1
+andres/20251210-round3/chain03/result-chain03-94.json,0,0,0,0,0,0,0,2,3,,user5
+andres/20251210-round3/chain03/result-chain03-94.json,0,0,0,0,0,0,0,2,2,,user3
+andres/20251210-round3/chain03/result-chain03-95.json,0,0,0,0,0,0,0,1,1,,user7
+andres/20251210-round3/chain03/result-chain03-95.json,0,0,0,0,0,0,0,1,2,"Tal y como yo lo hago en clase:
+- El open incluiría el encoding, por lo que algún estudiante puede entender que la apertura está mal.
+- En lugar de utilizar read, utilizo readlines.",user8
+andres/20251210-round3/chain03/result-chain03-96.json,1,2,0,0,0,0,2,2,3,"La pregunta no tiene sentido porque el bloque de código ya incluye un texto en el fichero datos.txt.
+Las siguientes respuestas se hacen suponiendo que no se incluye este texto en el bloque de código del enunciado.",user5
+andres/20251210-round3/chain03/result-chain03-96.json,0,2,0,0,0,0,1,2,2,"Todas menos esta """"Hola\n mundo\n"""" son respuestas correctas
+""¿Qué entrada debería introducir el usuario"" --> no hay ninguna entrada del usuario, es confuso.",user8
+andres/20251210-round3/chain03/result-chain03-97.json,0,0,0,0,0,0,0,2,4,,user5
+andres/20251210-round3/chain03/result-chain03-97.json,0,0,0,0,0,0,0,2,2,,user1
+andres/20251210-round3/chain03/result-chain03-98.json,0,0,0,0,0,0,0,3,3,,user1
+andres/20251210-round3/chain03/result-chain03-98.json,0,0,0,0,0,0,0,2,3,,user4
+andres/20251210-round3/chain03/result-chain03-99.json,0,0,0,0,0,0,0,2,3,,user3
+andres/20251210-round3/chain03/result-chain03-99.json,0,0,0,0,0,0,0,1,3,Pongo calidad alta porque involucra operaciones específicas y no obvias con cadenas de texto.,user2
+andres/20251210-round3/chain03/result-chain03-9.json,0,3,0,0,0,0,0,2,3,La respuesta correcta es 16,user5
+andres/20251210-round3/chain03/result-chain03-9.json,0,3,0,0,0,0,0,2,1,"El valor final es 16.
+",user2
+andres/20251210-round3/chain03/result-from-examples02-f20-0.json,0,3,0,0,0,0,0,1,1,"Ninguna de las respuestas es la correcta.
+No entiendo qué es [MCQ:] en el enunciado (aunque se puede obviar)
+Se crea una función que no se utiliza pero tampoco sirve para despistar porque se puede obviar directamente.",user4
+andres/20251210-round3/chain03/result-from-examples02-f20-0.json,0,3,0,0,0,0,0,1,1,El resultado de ejecutar el programa es: 1.0 0.0 1.0 0.0 0.0 0.0 4.0,user2
+andres/20251210-round3/chain03/result-from-examples02-f20-1.json,1,3,0,0,2,2,2,3,1,,user1
+andres/20251210-round3/chain03/result-from-examples02-f20-1.json,1,3,0,0,0,1,1,3,1,"No sabemos el contenido del arguemnto.
+Contiene list comprehensions, que no se ven en la asignatura.",user2
+andres/20251210-round3/chain03/result-from-examples02-f20-2.json,0,0,0,0,0,2,0,3,0,No vemos notación Big O en Programación I.,user3
+andres/20251210-round3/chain03/result-from-examples02-f20-2.json,0,0,0,0,0,2,2,4,0,No se da complejidad en Programación I,user4
+andres/20251210-round3/chain03/result-from-examples02-f20-3.json,0,3,2,1,0,0,1,2,0,"Sólo hay un distractor aunque se nota que quería generar 3 distractores.
+No sé qué significa [MCQ:] en la pregunta (aunque se puede obviar)
+La función realmente no funciona bien por eso considero que ninguna de las opciones es correcta.",user4
+andres/20251210-round3/chain03/result-from-examples02-f20-3.json,1,3,0,0,0,1,1,3,1,"Los distractores no se muestran separados.
+",user2
+andres/20251210-round3/chain03/result-from-examples02-f20-4.json,1,3,0,0,3,2,2,0,0,,user1
+andres/20251210-round3/chain03/result-from-examples02-f20-4.json,1,3,0,0,3,2,2,1,0,"[6] Al no haber pregunta, indico la última opción.
+",user2
+andres/20251210-round3/chain03/result-from-examples02-f20-5.json,1,3,0,0,3,2,2,4,0,,user6
+andres/20251210-round3/chain03/result-from-examples02-f20-5.json,0,0,0,0,3,0,2,4,0,"No hay código en la pregunta, así que no se puede responder bien.",user3
+andres/20251210-round3/chain03/result-from-examples02-f20-6.json,1,0,0,0,0,1,2,4,0,Las funciones están totalmente descontextualizadas y no se entiende qué es cada uno de los argumentos ni los datos contenidos en ellos.,user3
+andres/20251210-round3/chain03/result-from-examples02-f20-6.json,1,3,0,0,0,0,2,4,0,"No se entiende cuál es el formato de los datos, las opciones no se entienden bien (no sé si se refiere a las firmas de funciones o a código que llama a dichas funciones pasando esas variables, en cuyo caso no sabemos lo que tienen las variables). Los nombres de las variables parece más programación ofuscada, no creo que lo importante sea tratar de liar a los y las estudiantes con nombres de variables que no son conceptualmente buenos.",user4
+andres/20251210-round3/chain03/result-from-examples02-f20-7.json,1,2,0,0,0,0,1,2,0,depende del tipo de variables de la funcion (la suma puede hacer concadenar texto). Tampoco tiene pregunta (es el comentario del codigo),user6
+andres/20251210-round3/chain03/result-from-examples02-f20-7.json,0,0,0,1,0,0,1,0,0,"[1] DUDA: No hay pregunta fuera del código (pero está en el enunciado). DEC: Hay suficiente información, pero indico en [7] que falta claridad.
+[4] Es fácil ver que la función suma dos números, aunque no hayas estudiado programación.
+",user2
+andres/20251210-round3/chain03/result-from-examples02-f20-8.json,0,2,0,0,0,0,1,1,1,"[7] El enunciado habla de ""la siguiente línea"", pero sería mejor que se refiera al ""código"" en general (o bloque de código), no una línea.
+",user2
+andres/20251210-round3/chain03/result-from-examples02-f20-9.json,1,3,0,0,0,0,2,3,0,,user6
+andres/20251210-round3/chain03/result-from-examples02-f20-9.json,1,3,0,1,0,0,1,2,0,"No hay ninguna pregunta o enunciado del ejercicio.
+Si asumimos que la pregunta es el comentario del código, el ejercicio es muy raro.
+Se pregunta por una función que se calcula a partir de la altura y un ángulo dado y se dice que cambia la distancia, que es el parámetro de la otra función. Uff! que lio de ejercicio, no hay por donde cogerlo.",user5

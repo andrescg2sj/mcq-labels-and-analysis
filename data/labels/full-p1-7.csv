@@ -1,0 +1,385 @@
+part,ID,exercise,field_id,value1,value2,result,Reason,Other notes,Issue-1,Issue-codes,Solution-level,level,rev-state
+p5,9,andres/20251210-round3/chain03/result-chain03-10.json,difficulty,2,1,,,,,,,4-others,
+p5,8,andres/20251210-round3/chain03/result-chain03-10.json,distinct-options,2,0,0,"Cada una de las opciones se refiere a variables distintas, me cuesta encontrar una razón que las haga similiares.",No entiendo qué las hace similares,,,,4-others,Done
+p5,10,andres/20251210-round3/chain03/result-chain03-10.json,quality,2,1,,,,,,,4-others,
+p1,0,andres/20251210-round3/chain03/result-chain03-100.json,correct-answer,1,2,2,Es verdad la observación de la segunda revisión: hay 2 respuestas correctas,,,,,1-critical,Done
+p1,1,andres/20251210-round3/chain03/result-chain03-100.json,difficulty,3,2,,,,,,,1-critical,Done
+p1,2,andres/20251210-round3/chain03/result-chain03-100.json,quality,2,1,,,,,,,1-critical,Done
+p5,19,andres/20251210-round3/chain03/result-chain03-101.json,clarity,2,1,1,"La expresión “que se puede completar como” genera confusión. Sin embargo, si dejásemos la oración principal y quitásemos esta subordinada, la pregunta tendría sentido, así que la dejo como “falta claridad”.","¿Sería coherente con otros ejercicios “suponer” o “deducir” lo que dice el enunciado? (e.g. la intención de quien lo escribe, si existiera). Pero en otros casos (e.g. aludir a entrada ausente) lo consideramos contradicción.",Pregunta confusa,,,2-important,Done
+p5,18,andres/20251210-round3/chain03/result-chain03-101.json,correct-answer,3,0,3,"Ninguna es correcta (ambos comentarios coinciden en cuál sería la salida del programa, que no se encuentra entre las opciones).",,,,,2-important,Done
+p5,20,andres/20251210-round3/chain03/result-chain03-101.json,quality,2,1,,,,,,,2-important,Done
+p2,6,andres/20251210-round3/chain03/result-chain03-102.json,clarity,0,2,2,Es una contradicción que la línea donde insertar la opción quede fuera del código (debajo del texto del enunciado).,"En el código no hay una línea donde se insertaría el código, sino que está en el enunciado, debajo del texto. Diría que se aplica a este indicador. Me inclinaría a la última opción: “muy ambiguo”, … [ver caso 60]",Indicación para insertar fuera del código,,,3-relevant,Done
+p2,5,andres/20251210-round3/chain03/result-chain03-102.json,code-correctness,0,1,0,"Es caso límite. Para resolver este caso, observaremos que el código en sí no tiene errores, el problema es el conjunto del enunciado.",,,,"E,D",3-relevant,Done
+p2,3,andres/20251210-round3/chain03/result-chain03-102.json,enough-info,1,0,1,"Estrictamente hablando, podríamos decir que la información que da el enunciado es contradictoria. En todo caso, viendo el enunciado surge la pregunta de cuál sería el lugar correcto donde habría que insertar las opciones. En ese sentido, diremos que no hay suficiente información.",Pide insertar código pero el código ya está,Enunciado confuso: “… funcione correctamente y convierta las vocales en mayúsculas manteniendo las consonantes y espacios intactos”,,,3-relevant,Done
+p2,4,andres/20251210-round3/chain03/result-chain03-102.json,obviously-wrong,0,1,1,"Dado el propósito del código (convertir las vocales en mayúsculas), es fácil descartar el primer distractor (que añade la cadena vacía).",,,,E,3-relevant,Done
+p2,7,andres/20251210-round3/chain03/result-chain03-102.json,quality,2,0,,,,,,,3-relevant,Done
+p2,12,andres/20251210-round3/chain03/result-chain03-105.json,appropriateness,1,2,1,"Hay elementos que no son apropiados (list comprehension), pero la pregutnas es de programación.",,,,F,3-relevant,Done
+p2,13,andres/20251210-round3/chain03/result-chain03-105.json,clarity,0,2,0,"La pregunta se puede entender. Es verdad que no tiene sentido que todas las opciones sean válidas. Pero como eso ya se puede recoger en el indicador [2], no lo codificaremos aquí.",El problema es que todas las opciones dan lugar a la salida que pide el enunciado. ¿Se considera esto como falta de claridad (o contradicción…)?,,,,3-relevant,Done
+p2,11,andres/20251210-round3/chain03/result-chain03-105.json,code-correctness,0,2,0,El código es correcto (el hecho de que haya elementos que no se dan en clase no afecta a este indicador).,"Es verdad que aparece una línea (un comentario) separado del código. Eso es muy extraño, pero tampoco hace el código incorrecto.",,,,3-relevant,Done
+p2,9,andres/20251210-round3/chain03/result-chain03-105.json,correct-answer,0,3,2,Todas las opciones dan lugar a la salida por pantalla que pide el enunciado (múltiples respuestas correctas).,,,,,3-relevant,Done
+p2,14,andres/20251210-round3/chain03/result-chain03-105.json,difficulty,1,2,,,,,,,3-relevant,Done
+p2,10,andres/20251210-round3/chain03/result-chain03-105.json,distinct-options,0,2,2,"Puesto que el ejercicio pide una salida concreta, a efectos de la pregunta, todas las respuestas son equivalentes, por lo que diremos que son demasiado similares.",,,,,3-relevant,Done
+p2,8,andres/20251210-round3/chain03/result-chain03-105.json,enough-info,0,1,0,"Sí hay suficiente información, porque viendo el código (y probando las opciones) es posible encontrar respuestas correctas.",,,,,3-relevant,Done
+p2,15,andres/20251210-round3/chain03/result-chain03-105.json,quality,3,2,,,,,,,3-relevant,Done
+p1,3,andres/20251210-round3/chain03/result-chain03-109.json,quality,0,1,,,,,,,4-others,
+p5,12,andres/20251210-round3/chain03/result-chain03-110.json,clarity,1,0,0,"Una revisión señala que el código es poco “pythonico”, porque las funciones no tienen input inicial. Aunque eso sea verdad, y el código no se parezca a lo que es más familiar para el alumnado, el código en sí es comprensible, y la pregunta también.",La falta de claridad se atribuye a que es “poco pythonico” (…),poco pythonico (funciones sin input),,,4-others,Done
+p5,13,andres/20251210-round3/chain03/result-chain03-110.json,difficulty,2,1,,,,,,,4-others,
+p5,14,andres/20251210-round3/chain03/result-chain03-110.json,quality,1,2,,,,,,,4-others,
+p2,17,andres/20251210-round3/chain03/result-chain03-113.json,difficulty,3,0,,,,,,,4-others,
+p2,18,andres/20251210-round3/chain03/result-chain03-113.json,quality,3,1,,,,,,,4-others,
+p2,20,andres/20251210-round3/chain03/result-chain03-114.json,clarity,1,0,2,Alude a entrada de usuario ausente en el código. Contradictoria [Regla 7.3][Ver tb. ‘Temas Revisión’ Art. 6],Alusión a entrada de usuario ausente en el código [¿dicen algo de esto las reglas?][¿qué se ha hecho en otros casos?,alude a entrada ausente.,,,4-others,Done
+p2,21,andres/20251210-round3/chain03/result-chain03-114.json,difficulty,2,1,,,,,,,4-others,
+p2,19,andres/20251210-round3/chain03/result-chain03-114.json,enough-info,0,1,1,"Se habla de entrada de usuario ausente en el código. Según la formación, es falta de información.",,alude a entrada ausente.,,,4-others,Done
+p2,22,andres/20251210-round3/chain03/result-chain03-114.json,quality,0,2,,,,,,,4-others,
+p2,23,andres/20251210-round3/chain03/result-chain03-115.json,clarity,0,1,0,"El segundo comentario señala una posible interpretación contradictoria del enunciado. Pero dado que existe una interpretación coherente que es igualmente posible, me inclino a decir que es suficientemente clara (no sería clara si hubiese dos interpretaciones posibles, ambas coherentes pero incompatibles entre sí).",El segundo comentario se cuestiona cómo hay que entender el enunciado (al final de la función …) [ver cómo se han decidido el resto de indicadores del mismo ejercicio],,,,4-others,Done
+p2,24,andres/20251210-round3/chain03/result-chain03-115.json,quality,2,1,,,,,,,4-others,
+p5,36,andres/20251210-round3/chain03/result-chain03-116.json,clarity,0,2,2,No hay pregunta en el enunciado [ver reglas],,No hay pregunta.,,,4-others,Done
+p5,35,andres/20251210-round3/chain03/result-chain03-116.json,correct-answer,0,3,3,"Si no hay información suficiente, no hay respuesta correcta (ver reglas)",,,,,4-others,Done
+p5,34,andres/20251210-round3/chain03/result-chain03-116.json,enough-info,0,1,1,No hay pregunta en el enunciado,,No hay pregunta.,,,4-others,Done
+p5,37,andres/20251210-round3/chain03/result-chain03-116.json,quality,2,1,,,,,,,4-others,
+p5,11,andres/20251210-round3/chain03/result-chain03-117.json,quality,2,1,,,,,,,4-others,
+p1,4,andres/20251210-round3/chain03/result-chain03-118.json,difficulty,3,2,,,,,,,4-others,
+p1,5,andres/20251210-round3/chain03/result-chain03-118.json,quality,2,1,,,,,,,4-others,
+p1,6,andres/20251210-round3/chain03/result-chain03-119.json,quality,1,2,,,,,,,4-others,
+p1,10,andres/20251210-round3/chain03/result-chain03-12.json,clarity,2,1,2,"No tiene sentido elegir entre tres puntos de inserción dentro del código, y dar a elegir uno pero no proveer el código que se insertaría.","Pide opciones supuestamente de insertar, pero lo que hay son varios puntos de inserción (A, B, y C), y las opciones son literalmente A, B y C.
+¿Cuál sería la diferencia entre “no es clara” y “no tiene sentido”?",Pregunta/código confuso.,,,2-important,Done
+p1,9,andres/20251210-round3/chain03/result-chain03-12.json,code-correctness,1,0,0,"El código no genera errores. Puesto que el propósito no está claro, la lógica se asume como correcta salvo que se demuestre lo contrario.",,,,,2-important,Done
+p5,62,andres/20251210-round3/chain03/result-chain03-120.json,code-correctness,0,1,1,"Surge una duda. para responder a esta pregunta, ¿hay que considerar el código con los espacios vacíos, o suponiendo que se ha insertado la opción correcta? [Ver ‘Temas Revisión’ Art 5]. Aplicando un criterio similar al ejercicio 03-48, consideramos que, puesto que el código genera error al ejecutarlo tal y como está, se codifica como error.",¿se dice algo en las reglas?,,,,4-others,Done
+p1,7,andres/20251210-round3/chain03/result-chain03-121.json,quality,0,2,,,,,,,4-others,
+p2,32,andres/20251210-round3/chain03/result-chain03-123.json,clarity,2,0,1,Falta el formato/indentación [Regla 7.4],,Sin formato/indentación.,,,3-relevant,Done
+p2,31,andres/20251210-round3/chain03/result-chain03-123.json,code-correctness,3,1,1,Falta formato. Se codifica como opción “B” (errores menores),Sin formato/indentación. ¿habría que codificarlo de otra forma?,Falta formato/indentación,,F,3-relevant,Done
+p2,30,andres/20251210-round3/chain03/result-chain03-123.json,correct-answer,3,0,3,"Dado que falta información, no hay respuesta correcta (ver formación)",,,,,3-relevant,Done
+p2,33,andres/20251210-round3/chain03/result-chain03-123.json,difficulty,1,0,,,,,,,3-relevant,Done
+p2,29,andres/20251210-round3/chain03/result-chain03-123.json,enough-info,1,0,1,Código mal formateado. Falta información (ver formación),,Falta formato/indentación,,,3-relevant,Done
+p2,34,andres/20251210-round3/chain03/result-chain03-123.json,quality,0,3,,,,,,,3-relevant,Done
+p5,0,andres/20251210-round3/chain03/result-chain03-124.json,difficulty,2,1,,,,,,,4-others,
+p2,35,andres/20251210-round3/chain03/result-chain03-125.json,difficulty,2,1,,,,,,,4-others,
+p2,36,andres/20251210-round3/chain03/result-chain03-125.json,quality,0,3,,,,,,,4-others,
+p5,55,andres/20251210-round3/chain03/result-chain03-127.json,correct-answer,2,0,0,"Los distractores son afirmaciones verdaderas, pero se pide la falsa, que es la propuesta.",,,,,1-critical,Done
+p5,56,andres/20251210-round3/chain03/result-chain03-127.json,difficulty,1,0,,,,,,,1-critical,Done
+p1,8,andres/20251210-round3/chain03/result-chain03-128.json,difficulty,2,0,,,,,,,4-others,
+p2,45,andres/20251210-round3/chain03/result-chain03-13.json,difficulty,1,2,,,,,,,4-others,
+p2,46,andres/20251210-round3/chain03/result-chain03-13.json,quality,1,2,,,,,,,4-others,
+p5,57,andres/20251210-round3/chain03/result-chain03-130.json,distinct-options,2,0,0,"Cuando son números resultado de operaciones, las entendemos como diferentes (ver reglas)",,,,,4-others,Done
+p5,58,andres/20251210-round3/chain03/result-chain03-130.json,obviously-wrong,1,0,0,"Aplicando las reglas, las opciones que requieren realizar operaciones aritméticas no se considearn obvias [punto 1 de las reglas para este indicador]",,,,F,4-others,Done
+p2,40,andres/20251210-round3/chain03/result-chain03-131.json,quality,3,2,,,,,,,4-others,
+p2,41,andres/20251210-round3/chain03/result-chain03-133.json,code-correctness,3,0,0,El código funciona sin problemas.,,,,,4-others,Done
+p2,42,andres/20251210-round3/chain03/result-chain03-133.json,difficulty,2,3,,,,,,,4-others,
+p2,43,andres/20251210-round3/chain03/result-chain03-133.json,quality,2,3,,,,,,,4-others,
+p5,44,andres/20251210-round3/chain03/result-chain03-138.json,clarity,0,2,1,"No hay pregunta, aunque el comentario da una pista de lo que se pide. Si no hubiera ninguna, sería claramente la opción C. Como hay duda (y en línea con otras revisiones) asignamos B",Ver [Revisión por niveles],,,,3-relevant,Done
+p5,43,andres/20251210-round3/chain03/result-chain03-138.json,code-correctness,0,1,0,El código se ejecuta sin generar errores tal y como está.,,,,,3-relevant,Done
+p5,42,andres/20251210-round3/chain03/result-chain03-138.json,correct-answer,0,3,0,Se puede consider correcta la respueta propuesta.,,,,D,3-relevant,Done
+p5,45,andres/20251210-round3/chain03/result-chain03-138.json,difficulty,1,0,,,,,,,3-relevant,Done
+p5,41,andres/20251210-round3/chain03/result-chain03-138.json,enough-info,0,1,0,"No hay una pregunta separada del código, aunque es cierto que se puede intuir (es un caso dudoso).",La pregunta forma parte del comentario,No hay pregunta.,,D,3-relevant,Done
+p5,46,andres/20251210-round3/chain03/result-chain03-138.json,quality,2,0,,,,,,,3-relevant,Done
+p1,11,andres/20251210-round3/chain03/result-chain03-139.json,difficulty,0,2,,,,,,,4-others,
+p1,23,andres/20251210-round3/chain03/result-chain03-14.json,code-correctness,1,0,1,El código tiene un error (es el tema del ejercicio),,,,,1-critical,Done
+p1,24,andres/20251210-round3/chain03/result-chain03-14.json,difficulty,1,0,,,,,,,1-critical,Done
+p1,25,andres/20251210-round3/chain03/result-chain03-14.json,quality,1,2,,,,,,,1-critical,Done
+p4,3,andres/20251210-round3/chain03/result-chain03-140.json,code-correctness,0,1,1,El código tiene un error (es el tema del ejercicio),,,,,1-critical,Done
+p4,4,andres/20251210-round3/chain03/result-chain03-140.json,difficulty,2,1,,,,,,,1-critical,Done
+p2,50,andres/20251210-round3/chain03/result-chain03-141.json,clarity,2,1,1,"En casos similares (e.g. en la formación) se ha indicado “poco claro”. Aquí se alude a una entrada, pero no se especifica que sea del usuario. Técnicamente, es válido, porque estamos hablando de un acceso a memoria  secundaria, que es un dispositivo de entrada/salida, pero no es un uso habitual del término, y probablemente menos en una asignatura introductoria. No me atrevo a decir que sea contradictoria, pero desde luego falta claridad [Para más info. ver ‘Temas Revisión’, Art. 6]","La formación no es clara sobre lo que es claro (valga la reduncancia). Pero sería válido decir que es contradictoria (aunque entonces, en todos aquellos que se hable de entrada de usuario sin haberla, habría que especificar lo mismo). ",,,D,4-others,Done
+p2,47,andres/20251210-round3/chain03/result-chain03-141.json,correct-answer,3,0,3,Puesto que no has suficiente información (indicador 1) no hay respuestas correctas (ver formación),,,,,4-others,Done
+p2,48,andres/20251210-round3/chain03/result-chain03-141.json,distinct-options,0,1,1,Los distractores 1 y 3 son prácticamente iguales a efectos de lo que se pide en el enunciado y de la lógica del programa.,"Puesto que el indicador 1, cuando no hay información, determina el 2º, también podría plenatearse si afecta a este.",,,,4-others,Done
+p2,49,andres/20251210-round3/chain03/result-chain03-141.json,obviously-wrong,0,1,0,"Para descartar los distractores, hay que entender el funcionamiento de readlines() y strip(), por lo que no me atrevería a decir que son obvios.",,,,F,4-others,Done
+p2,51,andres/20251210-round3/chain03/result-chain03-141.json,quality,1,0,,,,,,,4-others,
+p5,60,andres/20251210-round3/chain03/result-chain03-142.json,enough-info,0,1,0,Viendo el código se puede deducir el resultado.,(Fallo mío al revisar).,,,,4-others,Done
+p5,61,andres/20251210-round3/chain03/result-chain03-142.json,quality,0,1,,,,,,,4-others,
+p1,13,andres/20251210-round3/chain03/result-chain03-143.json,clarity,1,0,1,"No es clara porque no se sabe de qué tipo de error estamos hablando, y la respuesta podría varíar en función de ello.",,,,,2-important,Done
+p1,12,andres/20251210-round3/chain03/result-chain03-143.json,correct-answer,0,1,1,"Ambas revisiones han indicado que hay suficiente información, aunque el ejercicio plantea algunas dudas (no se sabe de qué tipo de error habla el enunciado, lo que podría alterar la respuesta). En caso de haber una respuesta correcta, me inclino a pensar que es el primer distractor, porque el caso típico de error en este tipo de programas sería IOError, y lo más probable es que ocurra lo que indica el primer distractor.",,,,,2-important,Done
+p1,14,andres/20251210-round3/chain03/result-chain03-144.json,appropriateness,0,1,1,"El ejercicio se refiere al tema de ámbitos, pero dado que da suficiente contexto para entender que es una situación excepcional, resulta extraño y puede confundir.","El ejercicio probablemente fue generado para el tema de ´”ambitos de variables”, pero al no indicarlo, parece sencillamente un ejercio extraño",,,,1-critical,Done
+p1,15,andres/20251210-round3/chain03/result-chain03-144.json,difficulty,3,1,,,,,,,1-critical,Done
+p1,16,andres/20251210-round3/chain03/result-chain03-144.json,quality,1,3,,,,,,,1-critical,Done
+p1,18,andres/20251210-round3/chain03/result-chain03-145.json,clarity,0,1,0,"Una de las revisiones indica que es el código es poco pythonico, lo cual puede hacer dudar. Es verdad que es poco pythonico. El problema que señala este comentario (según entiendo) es que, si viesen muchos ejercicios de este tipo, podría generar confusión en el alumnado, en el sentido de que podrían pensar que escribir este tipo de código es lo normal. Pero aquí entendemos que el objetivo de los ejercicios es únicamente un desafío para detectar habilidades y conocimientos, o su ausencia (pensando como referencia el examen final), y por tanto el alumnado debería estar prevenido de que puede cuestionar cualquier elemento que aparezca en ellos.",,Buscar afirmaciónfalsa.,,,2-important,Done
+p1,17,andres/20251210-round3/chain03/result-chain03-145.json,correct-answer,2,0,3,Yo diría que no hay ninguna respuesta correcta (porque todas son afirmaciones verdaderas y pide una falsa),,,,,2-important,Done
+p1,19,andres/20251210-round3/chain03/result-chain03-145.json,difficulty,2,3,,,,,,,2-important,Done
+p1,20,andres/20251210-round3/chain03/result-chain03-145.json,quality,2,1,,,,,,,2-important,Done
+p1,21,andres/20251210-round3/chain03/result-chain03-147.json,correct-answer,0,2,2,"Estrictamente hablando, hay varias respuestas que “se pueden insertar” de forma que el código funcione. Otra cosa es que son innecesarias, puesto que no está claro el propósito del programa.",Opciones mal formateadas. Pide modificar el código para obener un resultado que ya se obtiene,Dos distractores en el enunciado (mal formateados),,,1-critical,Done
+p1,22,andres/20251210-round3/chain03/result-chain03-147.json,quality,1,2,,,,,,,1-critical,Done
+p5,31,andres/20251210-round3/chain03/result-chain03-148.json,correct-answer,0,3,0,El valor final será 15 (la respuesta propuesta),,,,,1-critical,Done
+p1,26,andres/20251210-round3/chain03/result-chain03-151.json,clarity,0,1,0,"Una de las revisiones indica que es el código es poco pythonico, lo cual puede hacer dudar. Pero eso depende más del ámbito de la asignatura, así que en este indicador nos vamos a decantar por codificarla como clara.",,,,,4-others,Done
+p1,27,andres/20251210-round3/chain03/result-chain03-151.json,difficulty,2,4,,,,,,,4-others,
+p1,28,andres/20251210-round3/chain03/result-chain03-151.json,quality,2,1,,,,,,,4-others,
+p5,4,andres/20251210-round3/chain03/result-chain03-152.json,quality,1,2,,,,,,,4-others,
+p2,70,andres/20251210-round3/chain03/result-chain03-154.json,clarity,0,1,1,"Entiendo que la falta de claridad se debe a que, aunque se indiquen en comentarios dos módulos distintos, el código no aparece separado, lo cual sí sería más claro.","Ejercicio dividido en dos módulos, donde se trata de importar",,,,2-important,Done
+p2,69,andres/20251210-round3/chain03/result-chain03-154.json,code-correctness,0,1,0,"Si se distribuye el código en módulos como se sobreentiende, se ejecuta sin error, y no observo ningún motivo para indicar error.",,,,,2-important,Done
+p2,71,andres/20251210-round3/chain03/result-chain03-154.json,difficulty,3,1,,,,,,,2-important,Done
+p2,72,andres/20251210-round3/chain03/result-chain03-154.json,quality,2,1,,,,,,,2-important,Done
+p2,75,andres/20251210-round3/chain03/result-chain03-155.json,appropriateness,1,0,1,Asumo que el paso de funciones como arguemento no entra en el temario en ninguna de las clases.,Comprobar si el paso de funciones entre en el temario,,,A,3-relevant,Done
+p2,76,andres/20251210-round3/chain03/result-chain03-155.json,clarity,0,1,1,"Aquí no veo opción clara, las dos se pueden defender. Admitiría que el enunciado es un poco enrevesado.",El ejercicio pregunta la forma de pasar una función como argumento en otra.,Función como argumento de otra.,,D,3-relevant,Done
+p2,74,andres/20251210-round3/chain03/result-chain03-155.json,correct-answer,0,3,0,La respuesta propuesta es correcta (independientemente de que el alumnado pueda llegar a saberlo o no),,,,,3-relevant,Done
+p2,77,andres/20251210-round3/chain03/result-chain03-155.json,difficulty,3,1,,,,,,,3-relevant,
+p2,73,andres/20251210-round3/chain03/result-chain03-155.json,enough-info,0,1,0,"La respuesta propuesta es la solución al ejercicio, y en todo caso, a partir del enunciado mismo se puede deducir la respuesta, si sabes suficiente Python (en este indicador, no tenemos en cuenta si entra en los contenidos de la asignatura o no).",,,,,3-relevant,Done
+p2,78,andres/20251210-round3/chain03/result-chain03-155.json,quality,3,1,,,,,,,3-relevant,
+p2,82,andres/20251210-round3/chain03/result-chain03-156.json,clarity,1,0,1,No está claro por qué hay que importar nada.,,"Se habla de importar, pero las funciones están en el mismo bloque de código",,,3-relevant,Done
+p2,80,andres/20251210-round3/chain03/result-chain03-156.json,correct-answer,2,3,3,Puesto que no has suficiente información (indicador 1) no hay respuestas correctas (ver formación),,,,,3-relevant,Done
+p2,81,andres/20251210-round3/chain03/result-chain03-156.json,distinct-options,0,1,1,"Si la respuesta propuesta fuese correcta, entonces el segundo distractor también lo sería, lo cual las hace similares.",,,,,3-relevant,Done
+p2,79,andres/20251210-round3/chain03/result-chain03-156.json,enough-info,0,1,1,"La forma en que está planteado genera muchas dudas, resulta un tanto contradictoria. Porque no sabemos si las funciones se consideran situadas en otro módulo. Si fuera ese el caso, debería indicar claramente la separación de módulos, información que falta.  En cualquier otro caso, el enunciado habla de importar “las funciones necesarias” pero no hay manera de saber en exactamente qué funciones son necesarias y por qué.",Insertar código. Comparar todos aquellos ejercicios en que se dice lo de “para que funcione correctamente”,"Enunciado confuso: “...para que el bloque de código funcione correctamente, importando las funciones necesarias”",,,3-relevant,Done
+p2,83,andres/20251210-round3/chain03/result-chain03-156.json,quality,1,2,,,,,,,3-relevant,
+p2,84,andres/20251210-round3/chain03/result-chain03-157.json,difficulty,0,2,,,,,,,4-others,
+p2,85,andres/20251210-round3/chain03/result-chain03-157.json,quality,3,2,,,,,,,4-others,
+p2,86,andres/20251210-round3/chain03/result-chain03-158.json,clarity,0,1,0,"La segunda revisión parece indicar que no es clara porque se pregunta un aspecto que no se suele enseñar en clase. Sin embargo, eso correspondería a otro indicador; considero que la pregunta está correctamente formulada.",,"Preguntas sobre importar funciones, pero no se ve con el mismo detalle en todas las clases",,,1-critical,Done
+p2,87,andres/20251210-round3/chain03/result-chain03-158.json,difficulty,1,4,,,,,,,1-critical,Done
+p2,88,andres/20251210-round3/chain03/result-chain03-158.json,quality,1,2,,,,,,,1-critical,Done
+p2,91,andres/20251210-round3/chain03/result-chain03-159.json,clarity,1,2,2,Alude a entrada de usuario ausente en el código. Contradictoria [Regla 7.3],Dudo entre 1 y 2 ¿Es “poco clara” o “no tiene sentido”?,alude a entrada ausente.,,,4-others,Done
+p2,89,andres/20251210-round3/chain03/result-chain03-159.json,correct-answer,0,3,3,Puesto que no hay suficiente información (indicador 1) no hay respuestas correctas (ver formación),,,,,4-others,Done
+p2,92,andres/20251210-round3/chain03/result-chain03-159.json,difficulty,1,0,,,,,,,4-others,
+p2,90,andres/20251210-round3/chain03/result-chain03-159.json,distinct-options,0,2,2,"Este caso es complejo de interpretar, porque, al no haber entrada de usuario, las opciones no tienen sentido. Por otra parte, es fácil interpretar que las opciones tienen que ver con los posibles argumentos de la función calcular., en la penúltima línea. [Para resolver este caso, se introduce y aplica la regla A3] Aplicando esta regla, se puede decir que todas las opciones dan lugar a la salida por pantalla que pide el enunciado [Ver Temas Rev. Art. 2]",,,,,4-others,Done
+p2,93,andres/20251210-round3/chain03/result-chain03-159.json,quality,3,0,,,,,,,4-others,
+p1,29,andres/20251210-round3/chain03/result-chain03-160.json,difficulty,2,1,,,,,,,4-others,
+p1,30,andres/20251210-round3/chain03/result-chain03-160.json,quality,0,1,,,,,,,4-others,
+p2,96,andres/20251210-round3/chain03/result-chain03-161.json,difficulty,0,2,,,,,,,4-others,
+p2,97,andres/20251210-round3/chain03/result-chain03-161.json,quality,3,2,,,,,,,4-others,
+p5,39,andres/20251210-round3/chain03/result-chain03-162.json,difficulty,1,0,,,,,,,1-critical,Done
+p5,38,andres/20251210-round3/chain03/result-chain03-162.json,obviously-wrong,0,1,1,"Asumimos que en el momento del examen final, incluso quienes no han estudiado saben distinguir entre procedimientos (que no devuelven valor) y funciones (que sí lo devuelven). Eso hace obvias algunas de las opciones.",parecido a 163.,,,A,1-critical,Done
+p5,40,andres/20251210-round3/chain03/result-chain03-162.json,quality,3,2,,,,,,,1-critical,Done
+p5,22,andres/20251210-round3/chain03/result-chain03-163.json,difficulty,2,0,,,,,,,1-critical,Done
+p5,21,andres/20251210-round3/chain03/result-chain03-163.json,obviously-wrong,0,1,1,"Asumimos que en el momento del examen final, incluso quienes no han estudiado saben distinguir entre procedimientos (que no devuelven valor) y funciones (que sí lo devuelven). Eso hace obvias algunas de las opciones.",Se pide identificar afirmación falsa. Los dos primeros distractores son afirmaciones observables fácilmente (hablan de funciones que devuelven o no devuelven un valor). ¿asumimos que alguien sin estudiar puede saber eso? (tendería a pensar que sí),,,A,1-critical,Done
+p5,23,andres/20251210-round3/chain03/result-chain03-163.json,quality,3,1,,,,,,,1-critical,Done
+p1,31,andres/20251210-round3/chain03/result-chain03-164.json,quality,2,1,,,,,,,4-others,
+p2,100,andres/20251210-round3/chain03/result-chain03-165.json,correct-answer,3,2,2,"Ciñéndose a las palabras del enunciado cualquiera de las opciones “se puede” añadir al código para hacerlo correcto, porque ya lo es",,,,,4-others,Done
+p2,102,andres/20251210-round3/chain03/result-chain03-165.json,difficulty,1,2,,,,,,,4-others,
+p2,101,andres/20251210-round3/chain03/result-chain03-165.json,distinct-options,0,2,2,"Las respuestas son similares en sí, y los efectos de las diferencias en la ejecución son mínimas. Además, todas las respuestas dan lugar a un código correcto, que es lo que se pide en el ejercicio. Por tanto, a efectos del ejercicio, las respuetas están duplicadas. [Ver ‘Temas Revisión’, Art. 2]",,,,D,4-others,Done
+p2,99,andres/20251210-round3/chain03/result-chain03-165.json,enough-info,0,1,0,"El enunciado tal como está permite llegar a la conclusión de que no hace falta añadir nada, por lo que podemos decir que hay suficiente información.",,“para hacer que el bloque de código sea correcto”,,,4-others,Done
+p2,103,andres/20251210-round3/chain03/result-chain03-165.json,quality,1,0,,,,,,,4-others,
+p4,6,andres/20251210-round3/chain03/result-chain03-167.json,code-correctness,0,1,1,"El código produce un error al intentar ejecutarlo, y el tema del ejercicio es señalar el error.",,,,,2-important,Done
+p4,5,andres/20251210-round3/chain03/result-chain03-167.json,correct-answer,2,0,0,"Los distractores 1 y 3 tienen que ver con los errores conceptuales del código, pero la causa inmediata del error en ejecución es la respuesta propuesta. Nos ceñimos a este sentido más estricto de “error” (es decir, generar error durante la interpretación o ejecución)",,,,,2-important,Done
+p1,33,andres/20251210-round3/chain03/result-chain03-168.json,clarity,0,1,1,La introducción de los escapes de salto de línea en las opciones resta claridad al conjunto.,,,,,2-important,Done
+p1,32,andres/20251210-round3/chain03/result-chain03-168.json,correct-answer,3,0,3,"La secuencia sería 0 2 4 (en líneas separadas). Pero tal como se presentan las respuestas (escapando los saltos de línea), me inclino a decir que ninguna es correcta.",Inserta \n en las líneas,,,,2-important,Done
+p1,34,andres/20251210-round3/chain03/result-chain03-168.json,difficulty,0,2,,,,,,,2-important,Done
+p1,35,andres/20251210-round3/chain03/result-chain03-168.json,quality,0,2,,,,,,,2-important,Done
+p2,108,andres/20251210-round3/chain03/result-chain03-169.json,difficulty,3,1,,,,,,,4-others,
+p2,109,andres/20251210-round3/chain03/result-chain03-169.json,quality,2,3,,,,,,,4-others,
+p4,15,andres/20251210-round3/chain03/result-chain03-17.json,clarity,0,1,1,Falta el formato/indentación [Regla 7.4],,Falta formato/indentación,,,4-others,Done
+p4,14,andres/20251210-round3/chain03/result-chain03-17.json,enough-info,0,1,1,Falta indentación (ver formación),,Falta formato/indentación,,,4-others,Done
+p4,16,andres/20251210-round3/chain03/result-chain03-17.json,quality,0,1,,,,,,,4-others,
+p2,111,andres/20251210-round3/chain03/result-chain03-19.json,code-correctness,3,0,0,El código no contiene ningún error.,,,,,2-important,Done
+p2,110,andres/20251210-round3/chain03/result-chain03-19.json,correct-answer,2,1,2,"La respuesta propuesta es falsa, y el primer distractor también.",,,,,2-important,Done
+p2,112,andres/20251210-round3/chain03/result-chain03-19.json,difficulty,3,1,,,,,,,2-important,Done
+p1,41,andres/20251210-round3/chain03/result-chain03-2.json,difficulty,2,1,,,,,,,4-others,
+p1,42,andres/20251210-round3/chain03/result-chain03-2.json,quality,2,3,,,,,,,4-others,
+p2,114,andres/20251210-round3/chain03/result-chain03-20.json,difficulty,1,3,,,,,,,1-critical,Done
+p2,113,andres/20251210-round3/chain03/result-chain03-20.json,obviously-wrong,1,0,1,"Para decidir este indicador, asumiremos que en el examen final es sabido que la instrucción print genera un salto de línea al final. Por esa razón, el segundo distractor se podría descartar fácilmente, porque es fácil descartar que el programa escriba todo en una línea.",¿Se puede saber “sin haber estudiado” como dicen las reglas?,,,A,1-critical,Done
+p2,115,andres/20251210-round3/chain03/result-chain03-20.json,quality,2,4,,,,,,,1-critical,Done
+p2,118,andres/20251210-round3/chain03/result-chain03-21.json,clarity,0,2,1,"[D] Considero que la pregunta no es contradictoria, sencillamente es extraña, porque nos pregunta por algo superfluo (“qué código puede insertarse…”). No tiene la intencionalidad de la pregunta que crearía una persona para enseñar o evaluar conocimientos. Pero semánticamente es posible darle sentido, por eso me inclino a dejarlo en la opción B.",Dudo entre 1 y 2,,,D,3-relevant,Done
+p2,117,andres/20251210-round3/chain03/result-chain03-21.json,correct-answer,3,2,2,"Ciñéndose a las palabras del enunciado cualquiera de las opciones “se puede” añadir al código para hacerlo correcto, porque ya lo es",,,,,3-relevant,Done
+p2,119,andres/20251210-round3/chain03/result-chain03-21.json,difficulty,3,1,,,,,,,3-relevant,
+p2,116,andres/20251210-round3/chain03/result-chain03-21.json,enough-info,1,0,0,"El enunciado tal como está permite llegar a la conclusión de que no hace falta añadir nada, o que cualquier asignación de variables que no modifique ‘result’ sería una inserción válida en esa línea, por lo que podemos decir que hay suficiente información.",,"“para que el bloque de código funcione correctamente y calcule el factorial de 10, deteniéndose en 5”",,,3-relevant,Done
+p2,120,andres/20251210-round3/chain03/result-chain03-21.json,quality,3,0,,,,,,,3-relevant,
+p1,38,andres/20251210-round3/chain03/result-chain03-24.json,clarity,2,0,2,"Puesto que no hay respuesta posible, diría que no tiene sentido.","La pregunta no tiene resupesta porque el resultado es la suma de la última secuencia de números pares de la lista, que nunca puede dar 3.",,,,4-others,Done
+p1,37,andres/20251210-round3/chain03/result-chain03-24.json,code-correctness,1,0,0,"El código es correcto, lo que no tiene sentido es lo que se pide de él.",,,,,4-others,Done
+p1,36,andres/20251210-round3/chain03/result-chain03-24.json,enough-info,1,0,1,"El resultado es es la suma de los últimos números pares consecutivos introducidos (si están al final de la secuencia), por lo que nunca puede ser -3",,Pregunta contradictoria.,,,4-others,Done
+p5,28,andres/20251210-round3/chain03/result-chain03-25.json,difficulty,3,2,,,,,,,4-others,
+p5,29,andres/20251210-round3/chain03/result-chain03-25.json,quality,3,1,,,,,,,4-others,
+p2,124,andres/20251210-round3/chain03/result-chain03-26.json,correct-answer,3,0,3,La respuesta correcta es 8 (no aparece entre las opciones),,,,,1-critical,Done
+p2,125,andres/20251210-round3/chain03/result-chain03-26.json,difficulty,2,1,,,,,,,1-critical,Done
+p2,126,andres/20251210-round3/chain03/result-chain03-26.json,quality,3,2,,,,,,,1-critical,Done
+p3,127,andres/20251210-round3/chain03/result-chain03-27.json,difficulty,2,1,,,,,,,4-others,
+p2,128,andres/20251210-round3/chain03/result-chain03-28.json,clarity,1,0,1,"En todo caso, el tercer distractor no es claro.","distractor hace referencia a lo que una variable “puede ser”, pero sólo hay un camino de ejecución tal y como está el código,",,,,2-important,Done
+p2,127,andres/20251210-round3/chain03/result-chain03-28.json,correct-answer,2,0,2,"El comentario de la primera revisión está bien observado. De todas formas, interpretando que “puede ser” signifca que “puede tomar el valor en algún momento de la ejecución”, la afirmación del tercer distractor sería falsa, y por tanto una respuesta correcta, resultando en múltiples respuestas correctas.",,,,,2-important,Done
+p2,129,andres/20251210-round3/chain03/result-chain03-28.json,difficulty,1,2,,,,,,,2-important,Done
+p2,130,andres/20251210-round3/chain03/result-chain03-28.json,quality,0,2,,,,,,,2-important,Done
+p1,39,andres/20251210-round3/chain03/result-chain03-29.json,difficulty,1,2,,,,,,,4-others,
+p1,40,andres/20251210-round3/chain03/result-chain03-29.json,quality,1,2,,,,,,,4-others,
+p1,48,andres/20251210-round3/chain03/result-chain03-3.json,clarity,0,2,2,"No tiene sentido, porque se nos pregunta qué código hay que insertar para manejar el caso en que son iguales. Pero ya hay una condición que maneja ese caso, y el punto de inserción está fuera del bloque de “ifs”.",,2 Distractores mal formateados.,,,4-others,Done
+p1,46,andres/20251210-round3/chain03/result-chain03-3.json,distinct-options,2,0,2,Hay dos respuestas que son esencialmente iguales (”no hay diferencia enter X y Y” y “X y Y son iguales”),"En casos como este, las opciones que da este indicador no ayudan mucho.",Dos distractores en el enunciado (mal formateados),,,4-others,Done
+p1,45,andres/20251210-round3/chain03/result-chain03-3.json,enough-info,0,1,0,"Diría que sí hay suficiente información. Nos pregunta por qué hay que añadir para que el programa maneje el caso en que x e y sean iguales, pero ya lo maneja. Luego tengo suficiente información para alcanzar una respuesta válida, que sería “nada”, independientemente de las opciones.",Opciones mal formateadas.,,,,4-others,Done
+p1,47,andres/20251210-round3/chain03/result-chain03-3.json,obviously-wrong,0,1,1,"Puesto que el enunciado nos pide manejar el caso en que X e Y son iguales, la opción que dice “X e Y son diferentes” no tendría sentido, se puede descartar directamente por el significado, sin saber de programación.",,,,E,4-others,Done
+p5,59,andres/20251210-round3/chain03/result-chain03-31.json,quality,0,1,,,,,,,4-others,
+p5,15,andres/20251210-round3/chain03/result-chain03-32.json,difficulty,1,0,,,,,,,4-others,
+p5,54,andres/20251210-round3/chain03/result-chain03-33.json,obviously-wrong,1,0,1,"El objetivo del ejercicio podría ser diferenciar si se entiende la diferencia entre el operador + con cadenas y con números. Así, que al menos se podría dudar entre las opciones “2 y 5” y “10 y 15”, sin embargo, las otras dos puede sospecharse que son descartables, porque es muy difícil pensar un supuesto en que serían respuestas válidas.","Como indica el segundo comentario, el ejercicio distingue si se entiende la diferencia entre el operador + con cadenas y con números. ¿sabe eso alguien sin estudiar?",,,E,1-critical,Done
+p1,43,andres/20251210-round3/chain03/result-chain03-34.json,difficulty,2,1,,,,,,,4-others,
+p1,44,andres/20251210-round3/chain03/result-chain03-34.json,quality,1,2,,,,,,,4-others,
+p5,50,andres/20251210-round3/chain03/result-chain03-37.json,correct-answer,0,1,1,"Se pide una afirmación falsa. El segundo distractor es una afirmación falsa, pero la respuesta propuesta es verdadera.",,,,,2-important,Done
+p5,52,andres/20251210-round3/chain03/result-chain03-37.json,difficulty,2,1,,,,,,,2-important,Done
+p5,51,andres/20251210-round3/chain03/result-chain03-37.json,obviously-wrong,1,0,1,"La opción “resultado3 será None” es verdadera, y puesto que se busca una afirmación falsa habría que descartarla. Aunque es muy fácil, requiere recorrer mentalmente la función calcular(). Para ser consistentes con las reglas y otros ejercicios similares, diremos que no es obvia.",Comprobar si es correcto lo que dice el segundo comentario.,,,C,2-important,Done
+p5,53,andres/20251210-round3/chain03/result-chain03-37.json,quality,2,1,,,,,,,2-important,Done
+p3,138,andres/20251210-round3/chain03/result-chain03-38.json,quality,3,2,,,,,,,4-others,
+p5,3,andres/20251210-round3/chain03/result-chain03-39.json,clarity,0,1,1,"Yo diría que no está claro, porque el código no necesita añadir nada para funcionar “correctamente”.",“ para que el bloque de código funcione correctamente y muestre el área correctamente”,isnertar código,,,3-relevant,Done
+p5,1,andres/20251210-round3/chain03/result-chain03-39.json,correct-answer,0,2,2,"Puesto que el código funciona independientemente de la respuesta, diría que hay varias.",,,,,3-relevant,Done
+p5,2,andres/20251210-round3/chain03/result-chain03-39.json,obviously-wrong,1,0,1,"Vamos a asumir que en el momento del examen final, es conocido generalmente que return sólo se usa en funciones. Por tanto, incluso quienes no hayan estudiado pueden descartar ese distractor. En ese sentido, hay una opción obviamente errónea. [A5]",Las opciones a insertar no alteran el funcionamiento esencial del código. Es cierto que hay un “return” que fuera del ámbito de una función generaría un error. (¿asumimos que quien no ha estudiado sabe eso?),,,A,3-relevant,Done
+p1,61,andres/20251210-round3/chain03/result-chain03-4.json,difficulty,3,1,,,,,,,4-others,
+p1,62,andres/20251210-round3/chain03/result-chain03-4.json,quality,3,1,,,,,,,4-others,
+p1,50,andres/20251210-round3/chain03/result-chain03-40.json,difficulty,3,1,,,,,,,1-critical,Done
+p1,49,andres/20251210-round3/chain03/result-chain03-40.json,distinct-options,1,0,0,"Aunque las diferencias son muy pequeñas (especialmente con el tercer distractor), la salida del programa cuando se ejecuta tiene un formato preciso, y solamente la respuesta propuesta es igual (una cosideración diferente es si un ejercio así aporta algo).",,,,,1-critical,Done
+p1,51,andres/20251210-round3/chain03/result-chain03-40.json,quality,3,2,,,,,,,1-critical,Done
+p1,55,andres/20251210-round3/chain03/result-chain03-41.json,clarity,0,2,2,No hay pregunta.,,No hay pregunta.,,,3-relevant,Done
+p1,54,andres/20251210-round3/chain03/result-chain03-41.json,code-correctness,0,1,1,"Error: se llama a suma() con 3 argumentos, pero sólo admite 2.",,,,,3-relevant,Done
+p1,53,andres/20251210-round3/chain03/result-chain03-41.json,correct-answer,0,3,3,"Si no hay suficiente información, ninguna opción es correcta [reglas]",,,,,3-relevant,Done
+p1,56,andres/20251210-round3/chain03/result-chain03-41.json,difficulty,0,1,,,,,,,3-relevant,
+p1,52,andres/20251210-round3/chain03/result-chain03-41.json,enough-info,0,1,1,No hay suficiente información porque no hay pregunta [reglas],,No hay pregunta.,,,3-relevant,Done
+p1,57,andres/20251210-round3/chain03/result-chain03-41.json,quality,2,0,,,,,,,3-relevant,
+p4,20,andres/20251210-round3/chain03/result-chain03-43.json,difficulty,1,2,,,,,,,4-others,
+p2,150,andres/20251210-round3/chain03/result-chain03-44.json,clarity,2,0,2,No hay pregunta [Diap. 35],,,,,4-others,Done
+p2,151,andres/20251210-round3/chain03/result-chain03-44.json,difficulty,1,2,,,,,,,4-others,
+p2,152,andres/20251210-round3/chain03/result-chain03-44.json,quality,2,3,,,,,,,4-others,
+p1,58,andres/20251210-round3/chain03/result-chain03-45.json,correct-answer,3,0,3,Ninguna respuesta es verdadera,,,,,1-critical,Done
+p1,59,andres/20251210-round3/chain03/result-chain03-45.json,difficulty,3,2,,,,,,,1-critical,Done
+p1,60,andres/20251210-round3/chain03/result-chain03-46.json,difficulty,2,0,,,,,,,4-others,
+p2,156,andres/20251210-round3/chain03/result-chain03-47.json,code-correctness,0,1,0,El código se ejecuta correctamente tal como está. La función print() admite argumentos múltiples.,,,,,1-critical,Done
+p2,157,andres/20251210-round3/chain03/result-chain03-47.json,difficulty,2,1,,,,,,,1-critical,Done
+p5,6,andres/20251210-round3/chain03/result-chain03-48.json,code-correctness,0,1,1,El código es incompleto tal y como está.,,,,,4-others,Done
+p5,5,andres/20251210-round3/chain03/result-chain03-48.json,obviously-wrong,1,0,1,"Cuando la ejecución llega a la última línea, la variable ‘resultado’ contiene un número. Por tanto, no se puede llamar como una función. Vamos a asumir que es conocimiento general en el momento del examen final (o que al menos, quienes no han estudiado pueden sospecharlo). Por tanto, la opción “resultado(4,5)” sería sospechosa. [Ver ‘Temas Revisión’ Art. 8]","La opción de “resultado(4, 5) es bastante descartable, porque resultado no es una función (¿asumimos que quien no ha estudiado sabe eso?)",Dos distractores en el enunciado (mal formateados),,A,4-others,Done
+p5,7,andres/20251210-round3/chain03/result-chain03-48.json,quality,1,0,,,,,,,4-others,
+p5,32,andres/20251210-round3/chain03/result-chain03-49.json,difficulty,2,1,,,,,,,4-others,
+p5,33,andres/20251210-round3/chain03/result-chain03-49.json,quality,2,1,,,,,,,4-others,
+p3,162,andres/20251210-round3/chain03/result-chain03-5.json,difficulty,1,0,,,,,,,4-others,
+p5,25,andres/20251210-round3/chain03/result-chain03-51.json,clarity,2,1,2,Alude a entrada de usuario ausente en el código. Contradictoria [Regla 7.3],Hay que decidir entre “falta claridad” y “no tiene sentido”,alude a entrada ausente.,,,4-others,Done
+p5,24,andres/20251210-round3/chain03/result-chain03-51.json,correct-answer,0,3,3,"Si no hay información suficiente, no hay respuesta correcta (ver reglas)",,,,,4-others,
+p5,26,andres/20251210-round3/chain03/result-chain03-51.json,difficulty,1,2,,,,,,,4-others,
+p5,27,andres/20251210-round3/chain03/result-chain03-51.json,quality,3,1,,,,,,,4-others,
+p5,17,andres/20251210-round3/chain03/result-chain03-52.json,difficulty,0,1,,,,,,,4-others,
+p4,10,andres/20251210-round3/chain03/result-chain03-54.json,correct-answer,0,2,0,"El comentario en la revisión 2 afirma que el tercer distractor también es correcto. Dicho distractor afirma que la salida mostrará los valore ENTEROS de los numeros Pi, de Euler y razón áurea. En sentido general, es cierto que si se muestra el valor decimal, también se está mostrando el valor entero (a la izquierda del punto decimal). Sin embargo, en el contexto de programación, y especialmente en un ejercicio centrado en tipos de datos, se entienden los distintos tipos como opciones excluyentes: cada dato se almacena (y representa) como un tipo de dato u otro (enteros, punto flotante, etc). Asumiendo esta interpretacion, el tercer distractor no sería verdadero.
+Por otra parte, se podría plantear que la opción es ambigua, pero habría que indicar que la pregunta en su conjunto no es clara, cosa que no se hizo en ninguna de las dos revisiones.",,Sutilezas del contenido (formato de cadenas),,A,3-relevant,Done
+p4,13,andres/20251210-round3/chain03/result-chain03-54.json,difficulty,0,1,,,,,,,3-relevant,
+p4,11,andres/20251210-round3/chain03/result-chain03-54.json,distinct-options,0,1,0,Ver el razonamiento para el indicador ‘correct-answer’,,,,,3-relevant,Done
+p4,12,andres/20251210-round3/chain03/result-chain03-54.json,obviously-wrong,1,0,1,El segundo distractor se podría descartar fácilmente.,,,,E,3-relevant,Done
+p5,16,andres/20251210-round3/chain03/result-chain03-6.json,difficulty,0,1,,,,,,,4-others,
+p1,64,andres/20251210-round3/chain03/result-chain03-60.json,appropriateness,0,1,1,Ambos comentarios están de acuerdo en que ese tipo de formato no se ve en la asignatura.,,,,?,3-relevant,Done
+p1,65,andres/20251210-round3/chain03/result-chain03-60.json,clarity,1,0,0,"La pregunta es clara, se puede entender. Otra cosa es que el ejercicio es inútil. Tiene sentido semántico, aunque no tenga sentido pedagógico (lo que me preguntan se entinde, lo que no se entiende es por qué alguien haría una pregunta tan simple).",,,,,3-relevant,Done
+p1,63,andres/20251210-round3/chain03/result-chain03-60.json,code-correctness,1,0,0,"El código es correcto, aunque involucre conceptos que no se ven en la asignatura.",,,,,3-relevant,
+p1,66,andres/20251210-round3/chain03/result-chain03-60.json,difficulty,3,1,,,,,,,3-relevant,
+p1,67,andres/20251210-round3/chain03/result-chain03-60.json,quality,1,2,,,,,,,3-relevant,
+p1,68,andres/20251210-round3/chain03/result-chain03-63.json,correct-answer,0,2,2,"Como indica el segundo comentario, el segundo distractor también es verdadero.",,,,,1-critical,Done
+p1,69,andres/20251210-round3/chain03/result-chain03-63.json,difficulty,1,2,,,,,,,1-critical,Done
+p1,70,andres/20251210-round3/chain03/result-chain03-63.json,quality,1,2,,,,,,,1-critical,Done
+p1,73,andres/20251210-round3/chain03/result-chain03-66.json,appropriateness,0,1,0,"Aunque el código esté mal, no hay conceptos ajenos a la asignatura.",,,,,4-others,Done
+p1,72,andres/20251210-round3/chain03/result-chain03-66.json,code-correctness,3,0,1,En la formación decíamos que la ausencia de indentación se etiqueta como “errores menores”,Sin formato/indentación (quizás habría que revisar este criterio. ¿Dónde más aparece?),,,,4-others,Done
+p1,71,andres/20251210-round3/chain03/result-chain03-66.json,correct-answer,3,0,3,"El código no tiene indentación, lo que implica que no hay suficiente información, y por tanto ninguna opción es correcta.",,,,,4-others,Done
+p2,174,andres/20251210-round3/chain03/result-chain03-68.json,appropriateness,0,1,0,"Si hubiese indentación, entiendo que la pregunta sería aceptable, porque es un caso básico de recursividad.","Comparar con chain03-69 [en ese caso, hay acuerdo de que es apropiada]",,,,3-relevant,Done
+p2,175,andres/20251210-round3/chain03/result-chain03-68.json,clarity,0,2,1,Falta el formato/indentación [Regla 7.4],No hay indentación. ¿poco claro o sin sentido?,Sin formato/indentación.,,,3-relevant,
+p2,173,andres/20251210-round3/chain03/result-chain03-68.json,code-correctness,1,0,1,"Indentación ausente, produciría error al intentar ejecutar.",Sin formato/indentación,Falta formato/indentación,,,3-relevant,Done
+p2,172,andres/20251210-round3/chain03/result-chain03-68.json,correct-answer,0,2,3,Debido al indicador 1 (información insuficiente).,,,,,3-relevant,Done
+p2,171,andres/20251210-round3/chain03/result-chain03-68.json,enough-info,0,1,1,Falta información de indentación. [ver reglas],¿habría que codificarlo de otra forma?,Falta formato/indentación,,,3-relevant,Done
+p2,178,andres/20251210-round3/chain03/result-chain03-69.json,clarity,0,1,0,Me cuesta ver un motivo sufiiciente para decir que no es clara.,Trata de funciones recursivas. Una de las revisiones comenta que no se ven realmente en clase.,,,,3-relevant,Done
+p2,176,andres/20251210-round3/chain03/result-chain03-69.json,correct-answer,1,0,0,"Con la modificación que introduce el enunciado, la respuesta es correcta.",,,,,3-relevant,Done
+p2,177,andres/20251210-round3/chain03/result-chain03-69.json,obviously-wrong,1,0,0,"Quizás se podría razonar que el tercer distractor (0) es descartable, porque la función no puede devolver 0. Pero para ello, habría al menos que interpretar la función y considerar sus posibles vías de ejecución, o bien reconocer que es un factorial. En todo caso, no calificaría estas deducciones como “obvias”.",,,,E,3-relevant,Done
+p2,179,andres/20251210-round3/chain03/result-chain03-69.json,quality,3,2,,,,,,,3-relevant,
+p2,180,andres/20251210-round3/chain03/result-chain03-70.json,quality,2,3,,,,,,,4-others,
+p1,74,andres/20251210-round3/chain03/result-chain03-73.json,correct-answer,1,0,0,"La respuesta propuesta es la correcta, porque se la única falsa, que es lo que se pide.",,,,,1-critical,Done
+p1,75,andres/20251210-round3/chain03/result-chain03-73.json,difficulty,2,3,,,,,,,1-critical,Done
+p2,183,andres/20251210-round3/chain03/result-chain03-74.json,distinct-options,0,2,0,Las opciones son únicas (todas difieren al menos en un elemento de la lista frente al resto).,,,,,4-others,Done
+p2,184,andres/20251210-round3/chain03/result-chain03-74.json,obviously-wrong,0,1,0,No encuentro la razón para descartar ninguna de las respuestas como obviamente incorrecta. Todas requieren operar mentalmente. [ver reglas para este indicador],,,,R,4-others,Done
+p1,78,andres/20251210-round3/chain03/result-chain03-75.json,clarity,0,1,1,"Poner una línea con un error y luego preguntar cuál debe sustituirla no es una forma clara de preguntar, sobre todo si no se especifica el propósito del código.",,“para que sea correcto”,,,3-relevant,Done
+p1,77,andres/20251210-round3/chain03/result-chain03-75.json,correct-answer,0,2,2,"Si interpretamos el ejercicio sencillamente como seleccionar una línea que evite el error, el tercer distractor también es una respuesta correcta.",,,,,3-relevant,Done
+p1,79,andres/20251210-round3/chain03/result-chain03-75.json,difficulty,3,2,,,,,,,3-relevant,
+p1,76,andres/20251210-round3/chain03/result-chain03-75.json,enough-info,0,1,0,"Es cierto, como dice una revisión, que el enunciado no especifica el propósito del código, así que no está claro que se entiende por “correcto”. De todas formas, puesto que la línea señalada produce un error (intenta modifical una tupla), se puede entender la pregunta como señalar la línea que evita ese error (el problema es que hay varias opciones que lo permiten). En ese sentido, hay suficiente información.",,Parte confusa: “...para que el bloque de código sea correcto”,,,3-relevant,Done
+p1,80,andres/20251210-round3/chain03/result-chain03-75.json,quality,3,2,,,,,,,3-relevant,
+p2,191,andres/20251210-round3/chain03/result-chain03-76.json,clarity,0,1,1,"El código da error al ejecutar, pero esto no se contempla en las opciones, así que se puede considerar como falta de claridad (del conjunto, [ver regla 7.2])",,,,,4-others,Done
+p2,192,andres/20251210-round3/chain03/result-chain03-76.json,difficulty,1,2,,,,,,,4-others,
+p2,190,andres/20251210-round3/chain03/result-chain03-76.json,distinct-options,0,2,0,Las opciones son únicas (todas difieren frente al resto en al menos en un elemento de la lista o de la tupla).,,,,,4-others,Done
+p2,193,andres/20251210-round3/chain03/result-chain03-76.json,quality,1,2,,,,,,,4-others,
+p2,194,andres/20251210-round3/chain03/result-chain03-77.json,difficulty,2,3,,,,,,,4-others,
+p2,195,andres/20251210-round3/chain03/result-chain03-78.json,quality,2,1,,,,,,,4-others,
+p4,8,andres/20251210-round3/chain03/result-chain03-8.json,difficulty,2,0,,,,,,,1-critical,Done
+p4,7,andres/20251210-round3/chain03/result-chain03-8.json,obviously-wrong,0,1,1,"Diría que hay opciones que se pueden descartar fácilmente, porque el contenido de las funciones print() da pistas evidentes del funcionamiento del programa.","Ejercicio con árbol de “ifs” con salida del tipo “A es menor que B, y B es mayor que C”",,,E,1-critical,Done
+p4,9,andres/20251210-round3/chain03/result-chain03-8.json,quality,2,1,,,,,,,1-critical,Done
+p2,198,andres/20251210-round3/chain03/result-chain03-81.json,clarity,0,2,0,Me cuesta ver un motivo sufiiciente para decir que no es clara o que no tiene sentido.,,,,,3-relevant,Done
+p2,197,andres/20251210-round3/chain03/result-chain03-81.json,correct-answer,1,3,1,"La respuesta propuesta no es correcta, pero el segundo distractor es una respuesta correcta. (Al final resulta: x= 25 y= 22 z= 47).",,,,,3-relevant,Done
+p2,199,andres/20251210-round3/chain03/result-chain03-81.json,difficulty,2,0,,,,,,,3-relevant,
+p2,196,andres/20251210-round3/chain03/result-chain03-81.json,enough-info,0,1,0,"Hay una respuesta correcta, por tanto hay suficiente información (ver primer comentario)",,,,,3-relevant,Done
+p2,200,andres/20251210-round3/chain03/result-chain03-81.json,quality,2,0,,,,,,,3-relevant,
+p1,84,andres/20251210-round3/chain03/result-chain03-82.json,clarity,2,0,1,Falta el formato/indentación [Regla 7.4],,Sin formato/indentación.,,,3-relevant,Done
+p1,83,andres/20251210-round3/chain03/result-chain03-82.json,code-correctness,3,0,1,El código no es correcto tal y como se presenta (Falta de indentación),Sin formato/indentación (Ver 66),Falta formato/indentación,,,3-relevant,Done
+p1,82,andres/20251210-round3/chain03/result-chain03-82.json,correct-answer,3,1,3,"Dado que no hay información suficiente, ninguna opción es válida.",,,,,3-relevant,Done
+p1,81,andres/20251210-round3/chain03/result-chain03-82.json,enough-info,1,0,1,"Código mal indentado, lo codificamos como “falta información”",,Falta formato/indentación,,,3-relevant,Done
+p1,85,andres/20251210-round3/chain03/result-chain03-82.json,quality,1,2,,,,,,,3-relevant,
+p1,86,andres/20251210-round3/chain03/result-chain03-84.json,difficulty,0,1,,,,,,,4-others,
+p2,208,andres/20251210-round3/chain03/result-chain03-86.json,difficulty,2,0,,,,,,,4-others,
+p2,207,andres/20251210-round3/chain03/result-chain03-86.json,obviously-wrong,1,0,0,No encuentro motivos para afirmar que alguna de las opciones es obviamente errónea (y tampoco se indican en los comentarios) ¿Deberíamos dar por sabido que en Python las variables siempre se pueden reasignar?[D],,,,"E,D",4-others,Done
+p4,1,andres/20251210-round3/chain03/result-chain03-87.json,clarity,2,1,2,"Finalmente, estos casos (alusión a entrada de usuario ausente) se deciden como ‘2’ (contradictoria). Ver [‘Temas Revisión’ Art. 6]",Habrá que revisar los otros casos.,alude a entrada ausente.,,,4-others,Done
+p4,2,andres/20251210-round3/chain03/result-chain03-87.json,quality,1,0,,,,,,,4-others,
+p2,211,andres/20251210-round3/chain03/result-chain03-88.json,appropriateness,0,2,0,"No encuentro motivo para defender que la pregunta sale del ámbito de la asignatura (salvo por excesiva facilidad, pero este indicador no mide eso)",,,,,4-others,Done
+p2,209,andres/20251210-round3/chain03/result-chain03-88.json,distinct-options,0,2,0,"La pregunta se refiere a un número preciso, y todas las opciones son números distintos, por tanto no las consideraría repetidas.",,,,,4-others,Done
+p2,210,andres/20251210-round3/chain03/result-chain03-88.json,obviously-wrong,1,0,0,"Según las instrucciones, si las respuestas requieren calcular, no se descartan como obvias.",,,,F,4-others,Done
+p2,212,andres/20251210-round3/chain03/result-chain03-89.json,quality,1,0,,,,,,,4-others,
+p5,30,andres/20251210-round3/chain03/result-chain03-9.json,quality,3,1,,,,,,,4-others,
+p2,214,andres/20251210-round3/chain03/result-chain03-90.json,code-correctness,2,0,0,El código se ejecuta correctamente tal como está (el que haya elementos que no se dan en clase no afecta a este indicador),,,,,4-others,Done
+p2,213,andres/20251210-round3/chain03/result-chain03-90.json,correct-answer,3,0,0,"El resultado es [0,2,4]. La respuesta propuesta es correcta, porque afirma que la lista contiene los valores 0 y 2, pero está formulada de tal forma que no excluye la presencia del 4 (y todas las demás son falsas).",,,,,4-others,Done
+p2,215,andres/20251210-round3/chain03/result-chain03-90.json,quality,1,3,,,,,,,4-others,
+p2,216,andres/20251210-round3/chain03/result-chain03-91.json,quality,3,2,,,,,,,4-others,
+p4,18,andres/20251210-round3/chain03/result-chain03-92.json,difficulty,1,2,,,,,,,4-others,
+p4,17,andres/20251210-round3/chain03/result-chain03-92.json,distinct-options,2,1,2,Hay un distractor exactamente igual a la respuesta propuesta.,Repasar reglas.,,,,4-others,Done
+p4,19,andres/20251210-round3/chain03/result-chain03-92.json,quality,1,3,,,,,,,4-others,
+p2,218,andres/20251210-round3/chain03/result-chain03-93.json,correct-answer,3,0,3,Puesto que no has suficiente información (indicador 1) no hay respuestas correctas (ver formación),,,,,4-others,Done
+p2,220,andres/20251210-round3/chain03/result-chain03-93.json,difficulty,2,1,,,,,,,4-others,
+p2,217,andres/20251210-round3/chain03/result-chain03-93.json,enough-info,0,1,1,"El enunciado pregunta con qué línea de código hay que sustituir la el espacio subrayado (_____ ), pero en el código no aparece ese espacio. En estos casos se codificar como que falta información.",Ver casos parecidos y formación para asegurar.,para que el programa funcione correctamente y almacene las líneas del archivo en la lista resultado,,,4-others,Done
+p2,219,andres/20251210-round3/chain03/result-chain03-93.json,obviously-wrong,0,1,1,"Tal y como está el ejercicio, hay una línea en el código igual a la respuesta propuesta. Esto podría ser interpretado como una pista que permita descartara el resto.",,,,E,4-others,Done
+p2,221,andres/20251210-round3/chain03/result-chain03-94.json,quality,3,2,,,,,,,4-others,
+p1,87,andres/20251210-round3/chain03/result-chain03-95.json,quality,1,2,,,,,,,4-others,
+p3,227,andres/20251210-round3/chain03/result-chain03-96.json,clarity,2,1,2,"Aplicando el criterio de casos similares, se decidiría que no tiene sentido (por alusión a entrada de usuario ausente) [Ver ‘Temas Revisión’, Art. 6]",[revisar casos anteriores y formación],alude a entrada ausente.,,,4-others,Done
+p3,226,andres/20251210-round3/chain03/result-chain03-96.json,enough-info,1,0,1,"Se habla de entrada de usuario ausente en el código. Según la formación, es falta de información.",,alude a entrada ausente.,,,4-others,Done
+p3,228,andres/20251210-round3/chain03/result-chain03-96.json,quality,3,2,,,,,,,4-others,
+p2,223,andres/20251210-round3/chain03/result-chain03-97.json,quality,4,2,,,,,,,4-others,
+p2,224,andres/20251210-round3/chain03/result-chain03-98.json,difficulty,3,2,,,,,,,4-others,
+p4,0,andres/20251210-round3/chain03/result-chain03-99.json,difficulty,2,1,,,,,,,4-others,
+p5,48,andres/20251210-round3/chain03/result-from-examples02-f20-1.json,appropriateness,2,1,1,"Contiene list comprehensions. Es un aspecto puntual, pero la pregunta sigue siendo de programación.",¿Por qué no es “nada apropiada”?,,,,4-others,Done
+p5,49,andres/20251210-round3/chain03/result-from-examples02-f20-1.json,clarity,2,1,1,"El sentido de la pregunta parece ser “¿Qué resultado produce la función si se le pasa como argumento una lista bidimensional quie representa un cuadrado mágico?”, pero no está formulado claramente.",Pregunta sobre función que comprueba si un array bidimensional dado contiene un cuadrado mágico.,,,,4-others,Done
+p5,47,andres/20251210-round3/chain03/result-from-examples02-f20-1.json,code-correctness,2,0,0,"Podría decirse que el código no es muy “legible” en el sentido de que no está documentado ni tiene nombres que den pistas sobre su funcionamiento. Pero cumple las normas sintácticas de Python, así que en ese sentido lo consideramos un bloque de código correcto.",No sabría decir cuál es el error del código.,,,,4-others,Done
+p1,88,andres/20251210-round3/chain03/result-from-examples02-f20-2.json,clarity,0,2,1,"Diría que no es clara, porque la pregunta está dentro del código. [Ver ‘Temas Revisión’ Art. 3]",,Problemas con la pregunta,,,4-others,Done
+p1,89,andres/20251210-round3/chain03/result-from-examples02-f20-2.json,difficulty,3,4,,,,,,,4-others,
+p5,66,andres/20251210-round3/chain03/result-from-examples02-f20-3.json,appropriateness,0,1,0,"Lo que este indicador trata de capturar es si la pregunta invoclucra conceptos ajenos a la asginatura. La función es enrevesada, y puede plantear dificultades en muchos casos, pero no observo ningún concepto avanzado por sí mismo.",,,,,4-others,Done
+p5,67,andres/20251210-round3/chain03/result-from-examples02-f20-3.json,difficulty,2,3,,,,,,,4-others,
+p5,64,andres/20251210-round3/chain03/result-from-examples02-f20-3.json,distinct-options,2,0,2,"El ejercicio está mal formateado, mostrando unidos todos los distractores. Lo codificamos indicando que son demasiado similares.",Todos los distractores aparecen en una lína. Decir que son demasiado similares puede ser una forma de codificarlo. ¿la aceptamos?,todos los distractores en la misma línea.,,,4-others,Done
+p5,63,andres/20251210-round3/chain03/result-from-examples02-f20-3.json,enough-info,0,1,0,"El enunciado pregunta por lo que ocurrirá al ejecutar el código. Puesto que el código está dado, en posible comprobar si las opciones dadas son verdaderas o no (al menos, en las opciones que incluye el ejercicio).","La función no siempre da el resultado correcto (por ejemplo, en el cuarto caso pasa de (31, 5, 2023) a (32, 5, 2023))",,,,4-others,Done
+p5,65,andres/20251210-round3/chain03/result-from-examples02-f20-3.json,obviously-wrong,1,0,1,"Aunque esta pregunta sencillamente no se utilizaría en un escenario real por estar mal formada, para dar un contenido a este indicador, diremos que el hecho de que los distractores estén unidos nos hace sospechar que son obvios.",Los tres distractores están fusionados. ¿Se podría decir que eso las hace opciones obviamente erróneas?,,,E,4-others,Done
+p5,68,andres/20251210-round3/chain03/result-from-examples02-f20-3.json,quality,0,1,,,,,,,4-others,
+p1,92,andres/20251210-round3/chain03/result-from-examples02-f20-5.json,appropriateness,2,0,0,"Aunque no haya enunciado, no hay ninguna referencia a conceptos ajenos a la asignatura.",,,,,4-others,Done
+p1,91,andres/20251210-round3/chain03/result-from-examples02-f20-5.json,correct-answer,3,0,3,"Cuando no hay información, no puede haber respuesta correcta",,,,,4-others,Done
+p1,90,andres/20251210-round3/chain03/result-from-examples02-f20-5.json,enough-info,1,0,1,No hay pregunta ni código,,Ni pregunta ni código,,,4-others,Done
+p1,94,andres/20251210-round3/chain03/result-from-examples02-f20-6.json,appropriateness,1,0,1,"No involucra conceptos de programación ajenos al temario, pero el estilo ofuscado podría considerarse un aspecto que aleja el ejercicio del ámbito de la asignatura. [Introducimos y aplicamos regla A4]",Me quedo con dudas de si esto se debe registrar aquí o en “claridad” (dependería del contexto a partir del cual se ha generado este ejercicio).,,,D,4-others,Done
+p1,93,andres/20251210-round3/chain03/result-from-examples02-f20-6.json,correct-answer,0,3,3,"Las dos revisiones coinciden en que no hay información. Consecuentemente, según las reglas, ninguna opción es válida.",,,,,4-others,Done
+p2,233,andres/20251210-round3/chain03/result-from-examples02-f20-9.json,clarity,2,1,2,La acumulación de defectos impide dar sentido a la pregunta.,,,,,4-others,Done
+p2,232,andres/20251210-round3/chain03/result-from-examples02-f20-9.json,obviously-wrong,0,1,0,"El ejercicio no tiene sentido, y tampoco las opciones. Pero puesto que de entrada requiere examinarlo detenidamente para comprobar que no tiene sentido, me inclino por poner que no son obviamente erróneas (las opciones no tienen sentido, pero no es obvio, porque hay que comprobarlo).","¿hay que codificar eso como que son obviamente erróneas? El problema es que si ninguna tiene sentido, ninguna se puede descartar obviamente.",,,E,4-others,Done
+p7,19,andres/20251210-round3/chain03/result-chain03-129.json,obviously-wrong,0,1,1,"El cálculo de la media es un conocimiento general que se obtiene en secundaria, por tanto, si se intenta adivinar, se pueden descartar los distractores basándose en ese conocimiento general.","El ejercicio pregunta qué línea hay que usar para calcular la media. El problema es que se trata de un conocimiento general, y es muy fácil descartar los distractores.",,,E,1-critical,Done
+p7,20,andres/20251210-round3/chain03/result-chain03-129.json,quality,3,2,,,,,,,1-critical,Done
+p7,23,andres/20251210-round3/chain03/result-chain03-132.json,distinct-options,2,0,2,"Aunque es difícil dar una regla generar (si los resultados fueran iguales y erróneos, ¿diríamos que son opciones distintas?) pero en este caso, viendo que son todas correctas, me inclino por decir que son repetidas[Ver 03-105, ‘Temas Revisión’. Art. 2][D]","Todas las opciones (posibles entradas) generan el valor esperado, aunque son distintas en su literalidad",Todas las opciones producen la salida solicitada.,,,4-others,Done
+p7,24,andres/20251210-round3/chain03/result-chain03-132.json,difficulty,2,1,,,,,,,4-others,
+p7,25,andres/20251210-round3/chain03/result-chain03-132.json,quality,3,1,,,,,,,4-others,
+p7,36,andres/20251210-round3/chain03/result-chain03-146.json,appropriateness,0,1,1,"El código contiene funciones anidadas y modificación de una misma variable en diferentes ámbitos, aspectos que no se suelen tratar (o no se tratan en absoluto) en clase. Suponiendo que no queremos plantear este tipo de casos ni siquiera con el objetivo de comprobar que se entienden este tipo de casos límite, la pregunta no es apropiada.",Funciones anidadas y modificación de variables según el ámbito.,,,A,1-critical,Done
+p7,37,andres/20251210-round3/chain03/result-chain03-146.json,difficulty,3,2,,,,,,,1-critical,Done
+p7,39,andres/20251210-round3/chain03/result-chain03-149.json,correct-answer,0,3,3,"Aplicando las reglas, si no hay pregunta, ninguna opción es correcta.",,,,,4-others,Done
+p7,40,andres/20251210-round3/chain03/result-chain03-149.json,difficulty,2,1,,,,,,,4-others,
+p7,41,andres/20251210-round3/chain03/result-chain03-149.json,quality,3,0,,,,,,,4-others,
+p7,43,andres/20251210-round3/chain03/result-chain03-153.json,correct-answer,3,1,1,El tercer distractor es verdadero pero la respuesta propuesta no lo es (la salida del programa es: “15 5 50 20”).,,,,,3-relevant,Done
+p7,44,andres/20251210-round3/chain03/result-chain03-153.json,distinct-options,2,0,0,No encuentro una razón clara para decir que las opciones son similares.,No termino de ver por qué las respuestas pueden ser repetidas,,,,3-relevant,Done
+p7,45,andres/20251210-round3/chain03/result-chain03-153.json,obviously-wrong,1,0,0,"De acuerdo con las instrucciones de revisión, si las respuestas requieren hacer cálculos, no etiquetamos ninguna como obvia.","No veo cual es obvia (todas requieren cálculo, ver reglas)",,,F,3-relevant,Done
+p7,46,andres/20251210-round3/chain03/result-chain03-153.json,appropriateness,0,1,1,"El código contiene una función lambda. Asumo que eso no se ve en el temario. Por tanto, la pregunta no es apropiada.",Contiene funciones lambda. ¿Se ven en el temario?,,,A,3-relevant,Done
+p7,47,andres/20251210-round3/chain03/result-chain03-153.json,difficulty,2,1,,,,,,,3-relevant,
+p7,48,andres/20251210-round3/chain03/result-chain03-153.json,quality,3,1,,,,,,,3-relevant,
+p7,55,andres/20251210-round3/chain03/result-chain03-166.json,clarity,0,1,1,"falta claridad porque el programa imprime dos números, pero las opciones sólo incluyen un número.",falta claridad porque el programa imprime dos números.,,,,1-critical,Done
+p7,56,andres/20251210-round3/chain03/result-chain03-166.json,difficulty,0,1,,,,,,,1-critical,Done
+p7,63,andres/20251210-round3/chain03/result-chain03-1.json,correct-answer,1,2,2,"Se pide una afirmación falsa. La respuesta propuesta lo es, pero también lo es el segundo distractor. Por tanto, hay múltiples respuestas correctas.",Hay dos respuestas falsas (luego las dos son correctas),,,,1-critical,Done
+p7,64,andres/20251210-round3/chain03/result-chain03-1.json,difficulty,3,2,,,,,,,1-critical,Done
+p7,65,andres/20251210-round3/chain03/result-chain03-1.json,quality,3,1,,,,,,,1-critical,Done
+p7,66,andres/20251210-round3/chain03/result-chain03-23.json,enough-info,0,1,0,"El código no tiene errores formales. La respuesta propuesta podría ser válida, al menos descartando las demás, aunque no está claro por qué hay confusión y por qué esto es un error. De todas formas, se podría convenir en que hay suficiente información.","Pregunta por un error pero la respuesta recomendad habla de un aspecto del código que lo hace confuso. Normalmente hemos entendido como error un error de sintaxis, o algo que genera error en tiempo de ejecución [aunque no era explícito en las reglas]
+La respuesta se podría quizás acertar por descarte de las otras, pero no está claro por qué el valor 2 en x produce confusión, ni por qué esto es tan grave como para considerarlo un error.",,,,3-relevant,Done
+p7,67,andres/20251210-round3/chain03/result-chain03-23.json,correct-answer,0,3,0,Ver notas a ‘enough-info’,Ver el anterior,,,,3-relevant,Done
+p7,68,andres/20251210-round3/chain03/result-chain03-23.json,clarity,0,2,1,"No está del todo claro en qué sentido se usa la palabra “error” (ya que el código se ejecuta normalmente), ni por qué el hecho de que x valga 2 tras el bucle genera confusión, ni por qué esto es suficientemente problemático para considerarlo un error.",Ver las notas a ‘enough-info’. ,Definición de “error”,,,3-relevant,Done
+p7,69,andres/20251210-round3/chain03/result-chain03-23.json,difficulty,2,1,,,,,,,3-relevant,
+p7,70,andres/20251210-round3/chain03/result-chain03-23.json,quality,2,1,,,,,,,3-relevant,
+p7,83,andres/20251210-round3/chain03/result-chain03-42.json,enough-info,0,1,1,Alusión a entrada de usuario ausente de código. Ver instrucciones (diapositivas).,,alude a entrada ausente.,,,4-others,Done
+p7,84,andres/20251210-round3/chain03/result-chain03-42.json,correct-answer,0,3,3,Alusión a entrada de usuario ausente de código. Ver instrucciones (diapositivas).,,,,,4-others,Done
+p7,85,andres/20251210-round3/chain03/result-chain03-42.json,quality,2,1,,,,,,,4-others,
+p7,92,andres/20251210-round3/chain03/result-chain03-50.json,code-correctness,0,1,1,"El código generar error al ejecutarlo, por tanto es incorrecto.",,,,,1-critical,Done
+p7,104,andres/20251210-round3/chain03/result-chain03-55.json,obviously-wrong,0,1,1,"Se busca una afirmación falsa, y el primer distractor afirma que se usa el método .format(), lo cual se ve a simple vista. Si se está adivinando, al menos esa opción se descartaría fácilmente.",,,,E,4-others,Done
+p7,105,andres/20251210-round3/chain03/result-chain03-55.json,appropriateness,1,0,1,"Según uno de los comentarios, al menos en una clase no se explica la función str.format() (y el otro comentario mostraba dudas en este aspecto). Así que no es apropiada.","print(f””) o “”.format()
+Viendo la otra revisión, habría que inclinarse hacia el “no forma parte del temario”",Sutilezas del contenido (formato de cadenas),,,4-others,Done
+p7,106,andres/20251210-round3/chain03/result-chain03-56.json,appropriateness,2,0,1,"Hay un aspecto (el modo concreto de formatear datos en cadenas de texto) que no se da en las clases, pero la pregunta sigue siendo de la asignatura.",,Sutilezas del contenido (formato de cadenas),,,2-important,Done
+p7,107,andres/20251210-round3/chain03/result-chain03-56.json,clarity,0,1,1,El segundo comentario alude a que el segundo distractor no es claro (qué se entiende por “sin aplicar ninguna transformación”) [Estaría dispuesto a cambiarlo][D],,Sutilezas del contenido (formato de cadenas),,D,2-important,Done
+p7,108,andres/20251210-round3/chain03/result-chain03-58.json,appropriateness,1,0,1,"El primer comentario indica que no se ha insistido mucho en el formateo de variables. Además, en el ejercicio chain3-55 aparece una duda parecida. Uno de los comentarios indica que no se ve str.format() en clase. En ese sentido, la pregunta no es apropieada.",Sobre funcionalidades de formateo [probablemente tenga que darle la razón a la otra revisión],Sutilezas del contenido (formato de cadenas),,,1-critical,Done
+p7,109,andres/20251210-round3/chain03/result-chain03-58.json,difficulty,3,1,,,,,,,1-critical,Done
+p7,110,andres/20251210-round3/chain03/result-chain03-58.json,quality,1,2,,,,,,,1-critical,Done
+p7,111,andres/20251210-round3/chain03/result-chain03-62.json,distinct-options,1,0,0,"Es cierto que son muy parecidas, pero a efectos de la pregunta, se pueden distinguir todas entre sí. El primer distractor tiene ceros a la izquierda, el segundo distractor tiene más de dos decimales, y el tercer distractor tiene el último valor redondeado a la unidad.",Sobre formateo.,Sutilezas del contenido (formato de cadenas),,,2-important,Done
+p7,112,andres/20251210-round3/chain03/result-chain03-62.json,obviously-wrong,1,0,1,"Viendo las opciones, admitiría que, en caso de adivinar, se puede suponer que el “.2f” se refiere a dos valores decimales de z, lo que permitiría descartar los distractores segundo y tercero.[D]",No veo a primera vista cuáles son erróneas.,Sutilezas del contenido (formato de cadenas),,"E,D",2-important,Done
+p7,113,andres/20251210-round3/chain03/result-chain03-62.json,difficulty,0,1,,,,,,,2-important,Done
+p7,114,andres/20251210-round3/chain03/result-chain03-62.json,quality,0,2,,,,,,,2-important,Done
+p7,115,andres/20251210-round3/chain03/result-chain03-64.json,enough-info,1,0,0,"Según las reglas, la pregunta contiene suficiente información para responder (que haya más de una respuesta posible no es impedimento para esto)",Factorial/recursividad. No entiendo por qué falta información.,,,,4-others,Done
+p7,116,andres/20251210-round3/chain03/result-chain03-64.json,distinct-options,1,0,0,"Cada opción se refiere a un concepto o aspecto diferente, por lo que no veo razón para decir que son similares.",No veo qué las hace similares.,,,,4-others,Done
+p7,117,andres/20251210-round3/chain03/result-chain03-64.json,difficulty,3,2,,,,,,,4-others,
+p7,118,andres/20251210-round3/chain03/result-chain03-64.json,quality,3,1,,,,,,,4-others,
+p7,123,andres/20251210-round3/chain03/result-chain03-72.json,clarity,0,1,0,"Quizás se podría escribir mejor, pero se entiende.",Mi comentario plantea dudas sobre la claridad,,,,4-others,Done
+p7,149,andres/20251210-round3/chain03/result-from-examples02-f20-7.json,enough-info,1,0,0,"Aunque la pregunta está dentro del código (falta de claridad), es posible leerla, por lo que lo interpretaremos como suficiente información [Ver ‘Temas Revisión’ Art 3]","La pregunta está en un comentario en el código.
+No están claras las reglas para etiquetar este caso.",Confusión pregunta-código,,,4-others,Done
+p7,150,andres/20251210-round3/chain03/result-from-examples02-f20-7.json,correct-answer,2,0,2,"El tercer distractor también es cierto, porque si las entradas fuesen cadenas de texto el resultado sería una concatenación.",Ver ‘enough-info’,,,,4-others,Done
+p7,151,andres/20251210-round3/chain03/result-from-examples02-f20-7.json,obviously-wrong,0,1,1,"La función es tan simple que no intervienen apenas elementos específicos de programación, y dadas las opciones, si se intentase adivinar se descartarían fácilmente al menos el primer y el segundo distractor.[D]",Diría que son obvias (semántica),,,"E,D",4-others,Done
