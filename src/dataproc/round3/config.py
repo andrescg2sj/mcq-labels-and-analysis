@@ -51,7 +51,7 @@ part	ID	exercise	field_id	value1	value2	result	Reason	Other notes	Issue-1	Issue-
 
 Used in `update_solve()`
 """
-DEFAULT_RESOLVE = "data/labels/full-p1-7.csv"
+DEFAULT_RESOLVE = "data/labels/full-resolve-proposals.csv"
 
 """
 All information from interviews.

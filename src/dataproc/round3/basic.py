@@ -26,7 +26,7 @@ from dataproc.utils import load_list, separator
 
 Fields: exercise,enough-info,correct-answer,distinct-options,obviously-wrong,code-correctness,appropriateness,clarity,difficulty,quality,comments,username
 """
-DATA_FILE_R3 = "data/labels/rnd3-reviews-stacked-20260126-anonym.csv"
+DATA_FILE_R3 = "data/labels/stacked-reviews-anonym.csv"
 
 FINAL_DATASET_EXERCISES = "data/round3/final-exercises.txt"
 
