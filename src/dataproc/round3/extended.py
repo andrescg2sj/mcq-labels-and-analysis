@@ -49,7 +49,7 @@ DETAIL = DetailLog()
 CONFLICT_EXERCISES_LIST = "out/check/conflicts.txt"
 
 #Headers: exercise,enough-info,correct-answer,distinct-options,obviously-wrong,code-correctness,appropriateness,clarity,difficulty,quality,users
-DIS_MERGED_DATA_FILE_R3 = "data/labels/merged/merge-discard-20260513.csv"
+DIS_MERGED_DATA_FILE_R3 = "data/labels/merged/merge-discard.csv"
 RES_MERGED_DATA_FILE_R3 = "data/labels/merged/merge-resolve-20260506.csv"
 #merge-resolve-
 
