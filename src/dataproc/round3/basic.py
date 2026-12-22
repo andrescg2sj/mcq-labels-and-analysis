@@ -28,7 +28,7 @@ Fields: exercise,enough-info,correct-answer,distinct-options,obviously-wrong,cod
 """
 DATA_FILE_R3 = "data/labels/stacked-reviews-anonym.csv"
 
-FINAL_DATASET_EXERCISES = "data/round3/final-exercises.txt"
+FINAL_DATASET_EXERCISES = "data/labels/merged/final-exercises.txt"
 
 FINAL_DATASET_N = 154
 
